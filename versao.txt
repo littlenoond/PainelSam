@@ -1,0 +1,29 @@
+# Modelo da ficha do PainelSam.exe (Propriedades > Detalhes). Não escreva a versão aqui: o compilar.bat troca
+# {VERSAO}, {VERSAO4} e {AUTOR} pelos valores de VERSAO e AUTOR no PainelSam.py e grava em build\versao.txt.
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=({VERSAO_TUPLA}),
+    prodvers=({VERSAO_TUPLA}),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo([
+      StringTable('041604B0', [
+        StringStruct('CompanyName', '{AUTOR}'),
+        StringStruct('FileDescription', 'Painel Sam - Otimização do Windows 10'),
+        StringStruct('FileVersion', '{VERSAO4}'),
+        StringStruct('InternalName', 'PainelSam'),
+        StringStruct('LegalCopyright', '© 2026 {AUTOR} - Licença MIT'),
+        StringStruct('OriginalFilename', 'PainelSam.exe'),
+        StringStruct('ProductName', 'Painel Sam'),
+        StringStruct('ProductVersion', '{VERSAO4}')
+      ])
+    ]),
+    VarFileInfo([VarStruct('Translation', [0x0416, 1200])])
+  ]
+)

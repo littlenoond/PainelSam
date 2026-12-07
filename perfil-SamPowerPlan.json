@@ -1,0 +1,6631 @@
+{
+ "tipo": "perfil",
+ "versao": 1,
+ "windows": "Windows 10 Pro 22H2 (build 19045)",
+ "criado": "2026-10-22T16:54:26",
+ "items": {
+  "tema": [
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Themes\\Personalize",
+    "AppsUseLightTheme",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Themes\\Personalize",
+    "SystemUsesLightTheme",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Themes\\Personalize",
+    "EnableTransparency",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Themes\\Personalize",
+    "ColorPrevalence",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\DWM",
+    "AccentColor",
+    4,
+    4292311040
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\DWM",
+    "ColorizationColor",
+    4,
+    3288365271
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\DWM",
+    "ColorizationAfterglow",
+    4,
+    3288365271
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\DWM",
+    "ColorPrevalence",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\DWM",
+    "EnableWindowColorization",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Accent",
+    "AccentPalette",
+    3,
+    "A6D8FF0076B9ED00429CE3000078D700005A9E000042750000264200F7630C00"
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Accent",
+    "StartColorMenu",
+    4,
+    4288567808
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Accent",
+    "AccentColorMenu",
+    4,
+    4292311040
+   ]
+  ],
+  "efeitos": [
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\VisualEffects",
+    "VisualFXSetting",
+    4,
+    2
+   ],
+   [
+    "HKCU\\Control Panel\\Desktop",
+    "UserPreferencesMask",
+    3,
+    "9012078010000000"
+   ],
+   [
+    "HKCU\\Control Panel\\Desktop",
+    "DragFullWindows",
+    1,
+    "1"
+   ],
+   [
+    "HKCU\\Control Panel\\Desktop",
+    "FontSmoothing",
+    1,
+    "2"
+   ],
+   [
+    "HKCU\\Control Panel\\Desktop",
+    "FontSmoothingType",
+    4,
+    2
+   ],
+   [
+    "HKCU\\Control Panel\\Desktop",
+    "MenuShowDelay",
+    1,
+    "1"
+   ],
+   [
+    "HKCU\\Control Panel\\Desktop\\WindowMetrics",
+    "MinAnimate",
+    1,
+    "0"
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "TaskbarAnimations",
+    4,
+    1
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "ListviewAlphaSelect",
+    4,
+    1
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "ListviewShadow",
+    4,
+    1
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "IconsOnly",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\DWM",
+    "EnableAeroPeek",
+    4,
+    1
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\DWM",
+    "AlwaysHibernateThumbnails",
+    4,
+    0
+   ]
+  ],
+  "icones": [
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\HideDesktopIcons\\NewStartPanel",
+    "{645FF040-5081-101B-9F08-00AA002F954E}",
+    4,
+    0
+   ]
+  ],
+  "barra": [
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Search",
+    "SearchboxTaskbarMode",
+    4,
+    1
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "ShowTaskViewButton",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "ShowCortanaButton",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "TaskbarGlomLevel",
+    null,
+    null
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "TaskbarSmallIcons",
+    null,
+    null
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "MMTaskbarEnabled",
+    null,
+    null
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "MMTaskbarMode",
+    4,
+    2
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "MMTaskbarGlomLevel",
+    null,
+    null
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "TaskbarSizeMove",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "StoreAppsOnTaskbar",
+    4,
+    1
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "ShowCopilotButton",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Feeds",
+    "ShellFeedsTaskbarViewMode",
+    4,
+    2
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced\\People",
+    "PeopleBand",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\PenWorkspace",
+    "PenWorkspaceButtonDesiredVisibility",
+    4,
+    0
+   ]
+  ],
+  "iniciar": [
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "Start_TrackProgs",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "Start_TrackDocs",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "Start_NotifyNewApps",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "Start_SearchFiles",
+    4,
+    2
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "Start_ShowHelp",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "NoStartMenuHelp",
+    4,
+    1
+   ]
+  ],
+  "busca": [
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Search",
+    "BingSearchEnabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Search",
+    "CortanaConsent",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Search",
+    "AllowSearchToUseLocation",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Search",
+    "HistoryViewEnabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Search",
+    "DeviceHistoryEnabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\SearchSettings",
+    "IsDeviceSearchHistoryEnabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\SearchSettings",
+    "IsAADCloudSearchEnabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\SearchSettings",
+    "IsMSACloudSearchEnabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\SearchSettings",
+    "SafeSearchMode",
+    4,
+    1
+   ]
+  ],
+  "notificacoes": [
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Notifications\\Settings",
+    "NOC_GLOBAL_SETTING_TOASTS_ENABLED",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Notifications\\Settings",
+    "NOC_GLOBAL_SETTING_ALLOW_NOTIFICATION_SOUND",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Notifications\\Settings",
+    "NOC_GLOBAL_SETTING_ALLOW_TOASTS_ABOVE_LOCK",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Notifications\\Settings",
+    "NOC_GLOBAL_SETTING_ALLOW_CRITICAL_TOASTS_ABOVE_LOCK",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\PushNotifications",
+    "ToastEnabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\PushNotifications",
+    "LockScreenToastEnabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Multimedia\\Audio",
+    "UserDuckingPreference",
+    4,
+    3
+   ]
+  ],
+  "explorer": [
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "LaunchTo",
+    4,
+    1
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "HideFileExt",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "Hidden",
+    4,
+    2
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "ShowSuperHidden",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "SharingWizardOn",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "AutoCheckSelect",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "NavPaneShowAllFolders",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "NavPaneExpandToCurrentFolder",
+    null,
+    null
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "ShowSyncProviderNotifications",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "ShowStatusBar",
+    4,
+    1
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "ShowInfoTip",
+    4,
+    1
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "ShowCompColor",
+    4,
+    1
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "SeparateProcess",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "DontUsePowerShellOnWinX",
+    4,
+    1
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "DisallowShaking",
+    4,
+    1
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "ShowTypeOverlay",
+    4,
+    1
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "HideDrivesWithNoMedia",
+    null,
+    null
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer",
+    "ShowRecent",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer",
+    "ShowFrequent",
+    4,
+    1
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer",
+    "link",
+    3,
+    "00000000"
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\CabinetState",
+    "FullPath",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\OperationStatusManager",
+    "EnthusiastMode",
+    4,
+    1
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\Explorer",
+    "ConfirmFileDelete",
+    4,
+    0
+   ]
+  ],
+  "mouse": [
+   [
+    "HKCU\\Control Panel\\Mouse",
+    "MouseSpeed",
+    1,
+    "0"
+   ],
+   [
+    "HKCU\\Control Panel\\Mouse",
+    "MouseThreshold1",
+    1,
+    "0"
+   ],
+   [
+    "HKCU\\Control Panel\\Mouse",
+    "MouseThreshold2",
+    1,
+    "0"
+   ],
+   [
+    "HKCU\\Control Panel\\Mouse",
+    "MouseSensitivity",
+    1,
+    "10"
+   ],
+   [
+    "HKCU\\Control Panel\\Mouse",
+    "SmoothMouseXCurve",
+    3,
+    "0000000000000000156E000000000000004001000000000029DC0300000000000000280000000000"
+   ],
+   [
+    "HKCU\\Control Panel\\Mouse",
+    "SmoothMouseYCurve",
+    3,
+    "0000000000000000FD11010000000000002404000000000000FC12000000000000C0BB0100000000"
+   ],
+   [
+    "HKCU\\Control Panel\\Mouse",
+    "DoubleClickSpeed",
+    1,
+    "500"
+   ],
+   [
+    "HKCU\\Control Panel\\Mouse",
+    "MouseHoverTime",
+    1,
+    "400"
+   ],
+   [
+    "HKCU\\Control Panel\\Mouse",
+    "MouseTrails",
+    1,
+    "0"
+   ],
+   [
+    "HKCU\\Control Panel\\Mouse",
+    "SnapToDefaultButton",
+    1,
+    "0"
+   ],
+   [
+    "HKCU\\Control Panel\\Mouse",
+    "SwapMouseButtons",
+    1,
+    "0"
+   ],
+   [
+    "HKCU\\Control Panel\\Mouse",
+    "ActiveWindowTracking",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Control Panel\\Desktop",
+    "WheelScrollLines",
+    1,
+    "3"
+   ],
+   [
+    "HKCU\\Control Panel\\Desktop",
+    "WheelScrollChars",
+    1,
+    "3"
+   ],
+   [
+    "HKCU\\Control Panel\\Desktop",
+    "MouseWheelRouting",
+    4,
+    2
+   ]
+  ],
+  "teclado": [
+   [
+    "HKCU\\Control Panel\\Keyboard",
+    "KeyboardDelay",
+    1,
+    "1"
+   ],
+   [
+    "HKCU\\Control Panel\\Keyboard",
+    "KeyboardSpeed",
+    1,
+    "31"
+   ],
+   [
+    "HKCU\\Control Panel\\Keyboard",
+    "InitialKeyboardIndicators",
+    1,
+    "0"
+   ],
+   [
+    "HKCU\\Control Panel\\Keyboard",
+    "PrintScreenKeyForSnippingEnabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Control Panel\\Desktop",
+    "CursorBlinkRate",
+    1,
+    "530"
+   ],
+   [
+    "HKCU\\Keyboard Layout\\Toggle",
+    "HotKey",
+    4,
+    3
+   ],
+   [
+    "HKCU\\Keyboard Layout\\Toggle",
+    "Language Hotkey",
+    null,
+    null
+   ],
+   [
+    "HKCU\\Keyboard Layout\\Toggle",
+    "Layout Hotkey",
+    null,
+    null
+   ]
+  ],
+  "acessibilidade": [
+   [
+    "HKCU\\Control Panel\\Accessibility\\StickyKeys",
+    "Flags",
+    1,
+    "506"
+   ],
+   [
+    "HKCU\\Control Panel\\Accessibility\\ToggleKeys",
+    "Flags",
+    1,
+    "58"
+   ],
+   [
+    "HKCU\\Control Panel\\Accessibility\\Keyboard Response",
+    "Flags",
+    1,
+    "122"
+   ],
+   [
+    "HKCU\\Control Panel\\Accessibility\\MouseKeys",
+    "Flags",
+    1,
+    "62"
+   ]
+  ],
+  "buffer": [
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Services\\mouclass\\Parameters",
+    "MouseDataQueueSize",
+    4,
+    20
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Services\\kbdclass\\Parameters",
+    "KeyboardDataQueueSize",
+    4,
+    20
+   ]
+  ],
+  "pol-maquina": [
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Dsh",
+    "AllowNewsAndInterests",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\FVE",
+    "FDVDenyWriteAccess",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\InputPersonalization",
+    "AllowInputPersonalization",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Internet Explorer\\Main",
+    "TabProcGrowth",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Internet Explorer\\SQM",
+    "DisableCustomerImprovementProgram",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Messenger\\Client",
+    "CEIP",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\PCHealth\\ErrorReporting",
+    "ShowUI",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\PCHealth\\ErrorReporting",
+    "DoReport",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\PCHealth\\ErrorReporting\\DW",
+    "DWAllowHeadless",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\PCHealth\\ErrorReporting\\DW",
+    "DWNoFileCollection",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Peernet",
+    "Disabled",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\SearchCompanion",
+    "DisableContentFileUpdates",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\SQMClient\\Windows",
+    "CEIPEnable",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AdvertisingInfo",
+    "DisabledByGroupPolicy",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppCompat",
+    "DisableUAR",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppCompat",
+    "DisableInventory",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppCompat",
+    "AITEnable",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+    "LetAppsRunInBackground",
+    4,
+    2
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
+    "DisableWindowsConsumerFeatures",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
+    "DisableCloudOptimizedContent",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
+    "DisableConsumerAccountStateContent",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
+    "DisableTailoredExperiencesWithDiagnosticData",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
+    "DisableThirdPartySuggestions",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
+    "DisableSoftLanding",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\CurrentVersion\\Internet Settings",
+    "CallLegacyWCMPolicies",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\CurrentVersion\\MDM",
+    "DisableRegistration",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\CurrentVersion\\PushNotifications",
+    "NoCloudApplicationNotification",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection",
+    "DoNotShowFeedbackNotifications",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection",
+    "AllowTelemetry",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\DeviceInstall\\Settings",
+    "DisableSendRequestAdditionalSoftwareToWER",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\DeviceInstall\\Settings",
+    "DisableSendGenericDriverNotFoundToWER",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\EnhancedStorageDevices",
+    "TCGSecurityActivationDisabled",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\GameDVR",
+    "AllowgameDVR",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\HandwritingErrorReports",
+    "PreventHandwritingErrorReports",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\LocationAndSensors",
+    "DisableWindowsLocationProvider",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\LocationAndSensors",
+    "DisableLocationScripting",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\LocationAndSensors",
+    "DisableLocation",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\Network Connections",
+    "NC_PersonalFirewallConfig",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\OneDrive",
+    "DisableFileSyncNGSC",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\SettingSync",
+    "EnableBackupForWin8Apps",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\SettingSync",
+    "DisableSettingSync",
+    4,
+    2
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\System",
+    "EnableCdp",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\System",
+    "EnableActivityFeed",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\System",
+    "PublishUserActivities",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\System",
+    "UploadUserActivities",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\WCN\\UI",
+    "DisableWcnUi",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Error Reporting",
+    "Disabled",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Feeds",
+    "EnableFeeds",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search",
+    "AllowCortana",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search",
+    "AllowCortanaAboveLock",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search",
+    "AllowSearchToUseLocation",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search",
+    "AllowCloudSearch",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsCopilot",
+    "TurnOffWindowsCopilot",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\WinRM\\Service\\WinRS",
+    "AllowRemoteShellAccess",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows NT\\DiskQuota",
+    "Enable",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows NT\\DiskQuota",
+    "Enforce",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows Search ",
+    "ConnectedSearchUseWebOverMeteredConnections",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows Search ",
+    "DisableWebSearch ",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows Search ",
+    "ConnectedSearchUseWeb",
+    4,
+    0
+   ]
+  ],
+  "pol-usuario": [
+   [
+    "HKCU\\Software\\Policies\\Microsoft\\InputPersonalization",
+    "RestrictImplicitTextCollection",
+    4,
+    1
+   ],
+   [
+    "HKCU\\Software\\Policies\\Microsoft\\InputPersonalization",
+    "RestrictImplicitInkCollection",
+    4,
+    1
+   ],
+   [
+    "HKCU\\Software\\Policies\\Microsoft\\Windows\\AppCompat",
+    "DisablePCA",
+    4,
+    1
+   ],
+   [
+    "HKCU\\Software\\Policies\\Microsoft\\Windows\\CloudContent",
+    "DisableWindowsSpotlightFeatures",
+    4,
+    1
+   ],
+   [
+    "HKCU\\Software\\Policies\\Microsoft\\Windows\\CloudContent",
+    "ConfigureWindowsSpotlight",
+    4,
+    2
+   ],
+   [
+    "HKCU\\Software\\Policies\\Microsoft\\Windows\\CloudContent",
+    "IncludeEnterpriseSpotlight",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Policies\\Microsoft\\Windows\\CloudContent",
+    "DisableWindowsSpotlightWindowsWelcomeExperience",
+    4,
+    1
+   ],
+   [
+    "HKCU\\Software\\Policies\\Microsoft\\Windows\\CloudContent",
+    "DisableWindowsSpotlightOnActionCenter",
+    4,
+    1
+   ],
+   [
+    "HKCU\\Software\\Policies\\Microsoft\\Windows\\CloudContent",
+    "DisableWindowsSpotlightOnSettings",
+    4,
+    1
+   ],
+   [
+    "HKCU\\Software\\Policies\\Microsoft\\Windows\\CurrentVersion\\PushNotifications",
+    "NoTileApplicationNotification",
+    4,
+    1
+   ],
+   [
+    "HKCU\\Software\\Policies\\Microsoft\\Windows\\Explorer",
+    "HidePeopleBar",
+    4,
+    1
+   ],
+   [
+    "HKCU\\Software\\Policies\\Microsoft\\Windows\\Explorer",
+    "EnableLegacyBalloonNotifications",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Policies\\Microsoft\\Windows\\Explorer",
+    "DisableSearchBoxSuggestions",
+    4,
+    1
+   ],
+   [
+    "HKCU\\Software\\Policies\\Microsoft\\Windows\\Explorer",
+    "DisableNotificationCenter",
+    4,
+    1
+   ],
+   [
+    "HKCU\\Software\\Policies\\Microsoft\\Windows\\Explorer",
+    "NoPinningStoreToTaskbar",
+    4,
+    1
+   ],
+   [
+    "HKCU\\Software\\Policies\\Microsoft\\Windows\\Explorer",
+    "ExplorerRibbonStartsMinimized",
+    4,
+    1
+   ]
+  ],
+  "pol-sistema": [
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\ActiveDesktop",
+    "NoAddingComponents",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\ActiveDesktop",
+    "NoComponents",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\Attachments",
+    "ScanWithAntiVirus",
+    4,
+    3
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\DataCollection",
+    "AllowTelemetry",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\Explorer",
+    "ForceActiveDesktopOn",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\Explorer",
+    "NoActiveDesktop",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\Explorer",
+    "NoActiveDesktopChanges",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\Explorer",
+    "NoRecentDocsHistory",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\Explorer",
+    "NoDriveTypeAutoRun",
+    4,
+    255
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\Explorer",
+    "SettingsPageVisibility",
+    1,
+    "hide:easeofaccess-highcontrast;findmydevice;cortana-windowssearch;deviceencryption;network-airplanemode;delivery-optimization;backup;troubleshoot;windowsinsider"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\Explorer",
+    "HideSCAMeetNow",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\NonEnum",
+    "{0DF44EAA-FF21-4412-828E-260A8728E7F1}",
+    4,
+    32
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\NonEnum",
+    "{6DFD7C5C-2451-11d3-A299-00C04F8EF6AF}",
+    4,
+    1073741857
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\NonEnum",
+    "{BDEADF00-C265-11D0-BCED-00A0C90AB50F}",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\NonEnum",
+    "{1CF1260C-4DD0-4ebb-811F-33C572699FDE}",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\NonEnum",
+    "{3ADD1653-EB32-4cb0-BBD7-DFA0ABB5ACCA}",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+    "DSCAutomationHostEnabled",
+    4,
+    2
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+    "EnableCursorSuppression",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+    "EnableFullTrustStartupTasks",
+    4,
+    2
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+    "EnableUIADesktopToggle",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+    "EnableUwpStartupTasks",
+    4,
+    2
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+    "SupportFullTrustStartupTasks",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+    "SupportUwpStartupTasks",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+    "EnableFirstLogonAnimation",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+    "VerboseStatus",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+    "DisableAutomaticRestartSignOn",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+    "dontdisplaylastusername",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+    "scforceoption",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+    "shutdownwithoutlogon",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+    "undockwithoutlogon",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+    "DisableWindowsSpotlightOnSettings",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+    "DisableWindowsSpotlightWindowsWelcomeExperience",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+    "TaskbarNoNotification",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\TextInput",
+    "AllowLinguisticDataCollection",
+    4,
+    0
+   ]
+  ],
+  "sugestoes": [
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SlideshowEnabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "ContentDeliveryAllowed",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContentEnabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "FeatureManagementEnabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "OemPreInstalledAppsEnabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "PreInstalledAppsEnabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "RotatingLockScreenEnabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "RotatingLockScreenOverlayEnabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SilentInstalledAppsEnabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SoftLandingEnabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SystemPaneSuggestionsEnabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-202913Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-202914Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-280797Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-280811Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-280812Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-280813Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-280814Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-280815Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-280810Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-280817Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-310091Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-310092Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-310093Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-310094Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-314558Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-314559Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-314562Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-314563Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-314566Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-314567Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-338380Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-338387Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-338381Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-338388Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-338382Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-338389Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-338386Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-338393Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-346480Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-346481Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-353694Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-353695Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-353696Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-353697Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-353698Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-353699Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-88000044Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-88000045Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-88000105Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-88000106Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-88000161Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-88000162Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-88000163Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-88000164Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-88000165Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-88000166Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "PreInstalledAppsEverEnabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "RemediationRequired",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "SubscribedContent-88000326Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\AdvertisingInfo",
+    "Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Privacy",
+    "TailoredExperiencesWithDiagnosticDataEnabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Siuf\\Rules",
+    "NumberOfSIUFInPeriod",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Siuf\\Rules",
+    "PeriodInNanoSeconds",
+    null,
+    null
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\UserProfileEngagement",
+    "ScoobeSystemSettingEnabled",
+    4,
+    0
+   ]
+  ],
+  "digitacao": [
+   [
+    "HKCU\\Software\\Microsoft\\Input\\TIPC",
+    "Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\InputPersonalization",
+    "RestrictImplicitInkCollection",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\InputPersonalization",
+    "RestrictImplicitTextCollection",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\InputPersonalization\\TrainedDataStore",
+    "HarvestContacts",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Personalization\\Settings",
+    "AcceptedPrivacyPolicy",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Input\\Settings",
+    "InsightsEnabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\TabletTip\\1.7",
+    "EnableAutocorrection",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\TabletTip\\1.7",
+    "EnableSpellchecking",
+    4,
+    0
+   ]
+  ],
+  "segundo-plano": [
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\BackgroundAccessApplications",
+    "GlobalUserDisabled",
+    4,
+    1
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Search",
+    "BackgroundAppGlobalToggle",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\CDP",
+    "CdpSessionUserAuthzPolicy",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\CDP",
+    "NearShareChannelUserAuthzPolicy",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\CDP",
+    "RomeSdkChannelUserAuthzPolicy",
+    null,
+    null
+   ]
+  ],
+  "permissoes": [
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\activity",
+    "Value",
+    1,
+    "Allow"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\appDiagnostics",
+    "Value",
+    1,
+    "Deny"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\appointments",
+    "Value",
+    1,
+    "Deny"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\bluetooth",
+    "Value",
+    1,
+    "Allow"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\bluetoothSync",
+    "Value",
+    1,
+    "Allow"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\broadFileSystemAccess",
+    "Value",
+    1,
+    "Deny"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\cellularData",
+    "Value",
+    1,
+    "Allow"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\chat",
+    "Value",
+    1,
+    "Deny"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\contacts",
+    "Value",
+    1,
+    "Deny"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\documentsLibrary",
+    "Value",
+    1,
+    "Deny"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\email",
+    "Value",
+    1,
+    "Deny"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\gazeInput",
+    "Value",
+    1,
+    "Allow"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\humanInterfaceDevice",
+    "Value",
+    1,
+    "Allow"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\location",
+    "Value",
+    1,
+    "Deny"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\microphone",
+    "Value",
+    1,
+    "Allow"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\phoneCall",
+    "Value",
+    1,
+    "Deny"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\phoneCallHistory",
+    "Value",
+    1,
+    "Deny"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\picturesLibrary",
+    "Value",
+    1,
+    "Deny"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\radios",
+    "Value",
+    1,
+    "Deny"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\sensors.custom",
+    "Value",
+    1,
+    "Allow"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\serialCommunication",
+    "Value",
+    1,
+    "Allow"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\usb",
+    "Value",
+    1,
+    "Allow"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\userAccountInformation",
+    "Value",
+    1,
+    "Deny"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\userDataTasks",
+    "Value",
+    1,
+    "Deny"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\userNotificationListener",
+    "Value",
+    1,
+    "Deny"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\videosLibrary",
+    "Value",
+    1,
+    "Deny"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\webcam",
+    "Value",
+    1,
+    "Allow"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\wifiData",
+    "Value",
+    1,
+    "Allow"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\wiFiDirect",
+    "Value",
+    1,
+    "Allow"
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\activity",
+    "Value",
+    1,
+    "Allow"
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\appDiagnostics",
+    "Value",
+    1,
+    "Deny"
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\appointments",
+    "Value",
+    1,
+    "Deny"
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\bluetooth",
+    "Value",
+    1,
+    "Allow"
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\bluetoothSync",
+    "Value",
+    1,
+    "Deny"
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\broadFileSystemAccess",
+    "Value",
+    1,
+    "Deny"
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\cellularData",
+    "Value",
+    1,
+    "Allow"
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\chat",
+    "Value",
+    1,
+    "Deny"
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\contacts",
+    "Value",
+    1,
+    "Deny"
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\documentsLibrary",
+    "Value",
+    1,
+    "Deny"
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\email",
+    "Value",
+    1,
+    "Deny"
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\gazeInput",
+    "Value",
+    1,
+    "Allow"
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\humanInterfaceDevice",
+    "Value",
+    1,
+    "Allow"
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\microphone",
+    "Value",
+    1,
+    "Allow"
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\phoneCall",
+    "Value",
+    1,
+    "Deny"
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\phoneCallHistory",
+    "Value",
+    1,
+    "Deny"
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\picturesLibrary",
+    "Value",
+    1,
+    "Deny"
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\radios",
+    "Value",
+    1,
+    "Deny"
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\sensors.custom",
+    "Value",
+    1,
+    "Allow"
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\serialCommunication",
+    "Value",
+    1,
+    "Allow"
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\usb",
+    "Value",
+    1,
+    "Allow"
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\userAccountInformation",
+    "Value",
+    1,
+    "Deny"
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\userDataTasks",
+    "Value",
+    1,
+    "Deny"
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\userNotificationListener",
+    "Value",
+    1,
+    "Deny"
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\videosLibrary",
+    "Value",
+    1,
+    "Deny"
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\webcam",
+    "Value",
+    1,
+    "Allow"
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\wifiData",
+    "Value",
+    1,
+    "Allow"
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\wiFiDirect",
+    "Value",
+    1,
+    "Allow"
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\DeviceAccess\\Global\\LooselyCoupled",
+    "Value",
+    1,
+    "Deny"
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\DeviceAccess\\Global\\{52079E78-A92B-413F-B213-E8FE35712E72}",
+    "Value",
+    1,
+    "Deny"
+   ]
+  ],
+  "gamebar": [
+   [
+    "HKCU\\Software\\Microsoft\\GameBar",
+    "AutoGameModeEnabled",
+    4,
+    1
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\GameBar",
+    "AllowAutoGameMode",
+    4,
+    1
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\GameBar",
+    "UseNexusForGameBarEnabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\GameBar",
+    "ShowStartupPanel",
+    null,
+    null
+   ],
+   [
+    "HKCU\\System\\GameConfigStore",
+    "GameDVR_Enabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\System\\GameConfigStore",
+    "GameDVR_FSEBehaviorMode",
+    4,
+    0
+   ],
+   [
+    "HKCU\\System\\GameConfigStore",
+    "GameDVR_FSEBehavior",
+    null,
+    null
+   ],
+   [
+    "HKCU\\System\\GameConfigStore",
+    "GameDVR_HonorUserFSEBehaviorMode",
+    4,
+    0
+   ],
+   [
+    "HKCU\\System\\GameConfigStore",
+    "GameDVR_DXGIHonorFSEWindowsCompatible",
+    4,
+    0
+   ],
+   [
+    "HKCU\\System\\GameConfigStore",
+    "GameDVR_EFSEFeatureFlags",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\GameDVR",
+    "AppCaptureEnabled",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\GameDVR",
+    "AudioCaptureEnabled",
+    null,
+    null
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\GameDVR",
+    "HistoricalCaptureEnabled",
+    null,
+    null
+   ]
+  ],
+  "gpu": [
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers",
+    "HwSchMode",
+    4,
+    1
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\DirectX\\UserGpuPreferences",
+    "DirectXUserGlobalSettings",
+    1,
+    "VRROptimizeEnable=0;"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\Dwm",
+    "OverlayTestMode",
+    null,
+    null
+   ]
+  ],
+  "mmcss": [
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile",
+    "SystemResponsiveness",
+    4,
+    10
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile",
+    "NetworkThrottlingIndex",
+    4,
+    4294967295
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile",
+    "NoLazyMode",
+    null,
+    null
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile",
+    "AlwaysOn",
+    null,
+    null
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Games",
+    "GPU Priority",
+    4,
+    8
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Games",
+    "Priority",
+    4,
+    6
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Games",
+    "Scheduling Category",
+    1,
+    "High"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Games",
+    "SFIO Priority",
+    1,
+    "High"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Games",
+    "Affinity",
+    4,
+    4094
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Games",
+    "Background Only",
+    1,
+    "False"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Games",
+    "Clock Rate",
+    4,
+    10000
+   ]
+  ],
+  "cpu": [
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\PriorityControl",
+    "Win32PrioritySeparation",
+    4,
+    38
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerThrottling",
+    "PowerThrottlingOff",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\kernel",
+    "GlobalTimerResolutionRequests",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\kernel",
+    "DistributeTimers",
+    null,
+    null
+   ]
+  ],
+  "memoria": [
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management",
+    "DisablePagingExecutive",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management",
+    "LargeSystemCache",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management",
+    "PagingFiles",
+    1,
+    "C:\\pagefile.sys 0 0"
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management",
+    "ClearPageFileAtShutdown",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management\\PrefetchParameters",
+    "EnablePrefetcher",
+    4,
+    3
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management\\PrefetchParameters",
+    "EnableSuperfetch",
+    null,
+    null
+   ]
+  ],
+  "ntfs": [
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\FileSystem",
+    "NtfsDisableLastAccessUpdate",
+    4,
+    2147483649
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\FileSystem",
+    "NtfsDisable8dot3NameCreation",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\FileSystem",
+    "LongPathsEnabled",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\FileSystem",
+    "NtfsMemoryUsage",
+    4,
+    2
+   ]
+  ],
+  "tempos": [
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control",
+    "WaitToKillServiceTimeout",
+    1,
+    "5000"
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control",
+    "SvcHostSplitThresholdInKB",
+    4,
+    4294967295
+   ],
+   [
+    "HKCU\\Control Panel\\Desktop",
+    "HungAppTimeout",
+    1,
+    "2000"
+   ],
+   [
+    "HKCU\\Control Panel\\Desktop",
+    "WaitToKillAppTimeOut",
+    1,
+    "2000"
+   ],
+   [
+    "HKCU\\Control Panel\\Desktop",
+    "AutoEndTasks",
+    null,
+    null
+   ],
+   [
+    "HKCU\\Control Panel\\Desktop",
+    "LowLevelHooksTimeout",
+    null,
+    null
+   ],
+   [
+    "HKCU\\Control Panel\\Desktop",
+    "ForegroundLockTimeout",
+    4,
+    200000
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Serialize",
+    "StartupDelayInMSec",
+    4,
+    0
+   ],
+   [
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced\\DelayedApps",
+    "Delay_Sec",
+    4,
+    0
+   ]
+  ],
+  "fastboot": [
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Power",
+    "HiberbootEnabled",
+    4,
+    0
+   ]
+  ],
+  "erros": [
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\CrashControl",
+    "CrashDumpEnabled",
+    4,
+    3
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\CrashControl",
+    "AutoReboot",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\CrashControl",
+    "DisplayParameters",
+    null,
+    null
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\Windows Error Reporting",
+    "Disabled",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\Windows Error Reporting",
+    "DontShowUI",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\Windows Error Reporting",
+    "LoggingDisabled",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\Windows Error Reporting",
+    "DontSendAdditionalData",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\Windows Error Reporting",
+    "Consent",
+    4,
+    0
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\Windows Error Reporting",
+    "Disabled",
+    4,
+    1
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\Windows Error Reporting",
+    "DontShowUI",
+    4,
+    1
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\Windows Error Reporting",
+    "LoggingDisabled",
+    4,
+    1
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\Windows Error Reporting",
+    "DontSendAdditionalData",
+    4,
+    1
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\Windows Error Reporting",
+    "Consent",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Diagnostics\\Performance",
+    "DisableDiagnosticTracing",
+    4,
+    1
+   ]
+  ],
+  "update": [
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate",
+    "ExcludeWUDriversInQualityUpdate",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate",
+    "DisableWUfBSafeguards",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate\\AU",
+    "AUOptions",
+    4,
+    2
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\DriverSearching",
+    "DontSearchWindowsUpdate",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\DriverSearching",
+    "DriverUpdateWizardWuSearchEnabled",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\DriverSearching",
+    "SearchOrderConfig",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\MRT",
+    "DontOfferThroughWUAU",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Policies\\Microsoft\\WindowsStore",
+    "AutoDownload",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\WindowsUpdate\\UX\\Settings",
+    "ActiveHoursStart",
+    4,
+    8
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\WindowsUpdate\\UX\\Settings",
+    "ActiveHoursEnd",
+    4,
+    17
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\DeliveryOptimization\\Config",
+    "DODownloadMode",
+    null,
+    null
+   ],
+   [
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\DriverSearching",
+    "SearchOrderConfig",
+    4,
+    0
+   ],
+   [
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Device Metadata",
+    "PreventDeviceMetadataFromNetwork",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\Maps",
+    "AutoUpdateEnabled",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\PolicyManager\\current\\device\\System",
+    "AllowExperimentation",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\PolicyManager\\current\\device\\WiFi",
+    "AllowAutoConnectToWiFiSenseHotspots",
+    4,
+    0
+   ]
+  ],
+  "regional": [
+   [
+    "HKCU\\Control Panel\\International",
+    "Locale",
+    1,
+    "00000416"
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "LocaleName",
+    1,
+    "pt-BR"
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "s1159",
+    1,
+    ""
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "s2359",
+    1,
+    ""
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "sCurrency",
+    1,
+    "R$"
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "sDate",
+    1,
+    "/"
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "sDecimal",
+    1,
+    ","
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "sGrouping",
+    1,
+    "3;0"
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "sLanguage",
+    1,
+    "PTB"
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "sList",
+    1,
+    ";"
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "sLongDate",
+    1,
+    "dddd, d' de 'MMMM' de 'yyyy"
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "sMonDecimalSep",
+    1,
+    ","
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "sMonGrouping",
+    1,
+    "3;0"
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "sMonThousandSep",
+    1,
+    "."
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "sNativeDigits",
+    1,
+    "0123456789"
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "sNegativeSign",
+    1,
+    "-"
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "sPositiveSign",
+    1,
+    ""
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "sShortDate",
+    1,
+    "dd/MM/yyyy"
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "sThousand",
+    1,
+    "."
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "sTime",
+    1,
+    ":"
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "sTimeFormat",
+    1,
+    "HH:mm:ss"
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "sShortTime",
+    1,
+    "HH:mm"
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "sYearMonth",
+    1,
+    "MMMM' de 'yyyy"
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "iCalendarType",
+    1,
+    "1"
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "iCountry",
+    1,
+    "55"
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "iCurrDigits",
+    1,
+    "2"
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "iCurrency",
+    1,
+    "2"
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "iDate",
+    1,
+    "1"
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "iDigits",
+    1,
+    "2"
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "NumShape",
+    1,
+    "1"
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "iFirstDayOfWeek",
+    1,
+    "6"
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "iFirstWeekOfYear",
+    1,
+    "0"
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "iLZero",
+    1,
+    "1"
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "iMeasure",
+    1,
+    "0"
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "iNegCurr",
+    1,
+    "9"
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "iNegNumber",
+    1,
+    "1"
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "iPaperSize",
+    1,
+    "9"
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "iTime",
+    1,
+    "1"
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "iTimePrefix",
+    1,
+    "0"
+   ],
+   [
+    "HKCU\\Control Panel\\International",
+    "iTLZero",
+    1,
+    "1"
+   ]
+  ],
+  "fuso": {
+   "id": "E. South America Standard Time"
+  },
+  "uac": [
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+    "ConsentPromptBehaviorAdmin",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+    "ConsentPromptBehaviorUser",
+    4,
+    3
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+    "PromptOnSecureDesktop",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+    "EnableLUA",
+    4,
+    1
+   ]
+  ],
+  "mitigacoes": [
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management",
+    "FeatureSettingsOverride",
+    4,
+    3
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management",
+    "FeatureSettingsOverrideMask",
+    4,
+    3
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\kernel",
+    "MitigationOptions",
+    null,
+    null
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\DeviceGuard",
+    "EnableVirtualizationBasedSecurity",
+    null,
+    null
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\DeviceGuard\\Scenarios\\HypervisorEnforcedCodeIntegrity",
+    "Enabled",
+    null,
+    null
+   ]
+  ],
+  "remoto": [
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Remote Assistance",
+    "fAllowToGetHelp",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Terminal Server",
+    "fDenyTSConnections",
+    4,
+    1
+   ]
+  ],
+  "energia": {
+   "plans": [
+    {
+     "guid": "d6e0dce8-3c2c-42ce-8039-eefee084ea4b",
+     "name": "Sam - Power",
+     "builtin": false,
+     "pow": "cmVnZgEAAAABAAAA5kof6PGF3QEBAAAAAwAAAAAAAAABAAAAIAAAAAAQAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAALNqmofi8fERleYEfBaE4U6zapqH4vHxEZXmBHwWhOFOAAAAALRqmofi8fERleYEfBaE4U5ybXRtAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAOAuX0YAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhiaW4AAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAiP///25rLAAjwhfo8YXdAQAAAAD/////BgAAAAAAAADoCAAA/////wIAAABYAgAAmAAAAP////9IAAAAAAAAABgAAABkAAAAAAAAACQAAABkNmUwZGNlOC0zYzJjLTQyY2UtODAzOS1lZWZlZTA4NGVhNGIAAAAAGP///3NrAACYAAAAmAAAABMAAADQAAAAAQAEjLgAAADEAAAAAAAAABQAAAACAKQABwAAAAAQGAAZAAIAAQIAAAAAAAUgAAAAIQIAAAAaGAAAAACAAQIAAAAAAAUgAAAAIQIAAAAQGAAZAAIAAQIAAAAAAAUgAAAAIAIAAAAaGAAAAACAAQIAAAAAAAUgAAAAIAIAAAAQFAA/AA8AAQEAAAAAAAUSAAAAABoUAAAAABABAQAAAAAABRIAAAAAGhQAAAAAgAEBAAAAAAADAAAAAAEBAAAAAAAFEgAAAAEBAAAAAAAFEgAAANj///92awsAZAAAAKgBAAACAAAAAQBBAERlc2NyaXB0aW9uADgANgCY////UABsAGEAbgBvACAAZABlACAAZQBuAGUAcgBnAGkAYQAgAGQAZQAgAGEAbAB0AG8AIABkAGUAcwBlAG0AcABlAG4AaABvACAAZABvACAAUABhAGkAbgBlAGwAIABTAGEAbQAAANj///92awwAGAAAADgCAAACAAAAAQB2AEZyaWVuZGx5TmFtZXAAaQDg////UwBhAG0AIAAtACAAUABvAHcAZQByAAAAcgAAAPD///+AAQAAEAIAAAAAAACI////bmsgACB0EOjxhd0BAAAAACAAAAABAAAAAAAAAGgDAAD/////AAAAAP////+YAAAA/////0gAAAAAAAAAAAAAAAAAAAAAAAAAJAAAADAwMTJlZTQ3LTkwNDEtNGI1ZC05Yjc3LTUzNWZiYThiMTQ0MgAAAADw////aAQAAJAEAAAwMDEyiP///25rIAAgdBDo8YXdAQAAAABoAgAAAAAAAAAAAAD//////////wIAAADIAwAAmAAAAP////8AAAAAAAAAABwAAAAEAAAAAAAAACQAAAA2NzM4ZTJjNC1lOGE1LTRhNDItYjE2YS1lMDQwZTc2OTc1NmUAAAAA8P///2xmAQDwAgAANjczONj///92aw4ABAAAgAAAAAAEAAAAAQA2AEFDU2V0dGluZ0luZGV4RADY////dmsOAAQAAIAAAAAABAAAAAEAZQBEQ1NldHRpbmdJbmRleHAA8P///3gDAACgAwAAAAAAAIj///9uayAAFZsQ6PGF3QEAAAAAIAAAAAAAAAAAAAAA//////////8CAAAA4AIAAJgAAAD/////AAAAAAAAAAAcAAAABAAAAAAAAAAkAAAAMjQ1ZDg1NDEtMzk0My00NDIyLWIwMjUtMTNhNzg0ZjY3OWI3AAAAAPD////ABgAA6AYAADQ4ZTb4////oAkAANj///92aw4ABAAAgAEAAAAEAAAAAQAtAEFDU2V0dGluZ0luZGV4RADY////dmsOAAQAAIACAAAABAAAAAEAywBEQ1NldHRpbmdJbmRleMsAiP///25rIAAVmxDo8YXdAQAAAAAgAAAAAgAAAAAAAACoBgAA/////wAAAAD/////mAAAAP////9IAAAAAAAAAAAAAAAAAAAAAAAAACQAAAAyYTczNzQ0MS0xOTMwLTQ0MDItOGQ3Ny1iMmJlYmJhMzA4YTMAAAAA+P///0AKAAD4////CAsAAPj///+oCwAA8P///+AKAACIDAAAMzY2OIj///9uayAAFZsQ6PGF3QEAAAAAuAQAAAAAAAAAAAAA//////////8CAAAAIAYAAJgAAAD/////AAAAAAAAAAAcAAAABAAAAAAAAAAkAAAANDhlNmI3YTYtNTBmNS00NzgyLWE1ZDQtNTNiYjhmMDdlMjI2AAAAANj///92aw4ABAAAgAAAAAAEAAAAAQBGAEFDU2V0dGluZ0luZGV4RADY////dmsOAAQAAIAAAAAABAAAAAEATwBEQ1NldHRpbmdJbmRleF8A8P///9AFAAD4BQAAAAAAAIj///9uayAAFZsQ6PGF3QEAAAAAuAQAAAAAAAAAAAAA//////////8CAAAAUAQAAJgAAAD/////AAAAAAAAAAAcAAAABAAAAAAAAAAkAAAAZDRlOThmMzEtNWZmZS00Y2UxLWJlMzEtMWIzOGIzODRjMDA5AAAAAOj///9sZgIAWAUAADQ4ZTYwBgAAZDRlOdj///92aw4ABAAAgAAAAAAEAAAAAQDLAEFDU2V0dGluZ0luZGV4AwDY////dmsOAAQAAIAAAAAABAAAAAEAQQBEQ1NldHRpbmdJbmRleDYAiP///25rIAAVmxDo8YXdAQAAAAAgAAAAAQAAAAAAAAAACAAA/////wAAAAD/////mAAAAP////9IAAAAAAAAAAAAAAAAAAAAAAAAACQAAAA0ODY3MmYzOC03YTlhLTRiYjItOGJmOC0zZDg1YmUxOWRlNGUAAAAAiP///25rIAAVmxDo8YXdAQAAAAAQBwAAAAAAAAAAAAD//////////wIAAABgCAAAmAAAAP////8AAAAAAAAAABwAAAAEAAAAAAAAACQAAAAyYmZjMjRmOS01ZWEyLTQ4MDEtODIxMy0zZGJhZTAxYWEzOWQAAAAA8P///2xmAQCIBwAAMmJmY9j///92aw4ABAAAgAMAAAAEAAAAAQA0AEFDU2V0dGluZ0luZGV4MQDY////dmsOAAQAAIAAAAAABAAAAAEAZQBEQ1NldHRpbmdJbmRleFMA8P///xAIAAA4CAAAAAAAAIj///9uayAAFZsQ6PGF3QEAAAAAIAAAAAcAAAAAAAAASAwAAP////8AAAAA/////5gAAAD/////SAAAAAAAAAAAAAAAAAAAAAAAAAAkAAAANTQ1MzMyNTEtODJiZS00ODI0LTk2YzEtNDdiNjBiNzQwZDAwAAAAAMD///9sZgYAaAIAADAwMTLYAwAAMjQ1ZLgEAAAyYTczEAcAADQ4NjdwCAAANTQ1MzAOAAA3NTE2AAAAAAAAAACI////bmsgABWbEOjxhd0BAAAAAHAIAAAAAAAAAAAAAP//////////AQAAAGAEAACYAAAA/////wAAAAAAAAAAHAAAAAQAAAAAAAAAJAAAADM2Njg3ZjllLWUzYTUtNGRiZi1iMWRjLTE1ZWIzODFjNjg2MwAAAADY////dmsOAAQAAIAAAAAABAAAAAEAY+pBQ1NldHRpbmdJbmRleH2tiP///25rIAAVmxDo8YXdAQAAAABwCAAAAAAAAAAAAAD//////////wEAAAAwBQAAmAAAAP////8AAAAAAAAAABwAAAAEAAAAAAAAACQAAAAzNjY4N2Y5ZS1lM2E1LTRkYmYtYjFkYy0xNWViMzgxYzY4NjQAAAAA2P///3ZrDgAEAACAAAAAAAQAAAABAEEAQUNTZXR0aW5nSW5kZXgtAIj///9uayAAFZsQ6PGF3QEAAAAAcAgAAAAAAAAAAAAA//////////8BAAAAOAUAAJgAAAD/////AAAAAAAAAAAcAAAABAAAAAAAAAAkAAAANDY1ZTFmNTAtYjYxMC00NzNhLWFiNTgtMDBkMTA3N2RjNDE4AAAAANj///92aw4ABAAAgFwAAAAEAAAAAQDkFEFDU2V0dGluZ0luZGV4frLY////dmsOAAQAAIADAAAABAAAAAEAaQBBQ1NldHRpbmdJbmRleEkAiP///25rIAAVmxDo8YXdAQAAAABwCAAAAAAAAAAAAAD//////////wEAAABABQAAmAAAAP////8AAAAAAAAAABwAAAAEAAAAAAAAACQAAAA0NjVlMWY1MC1iNjEwLTQ3M2EtYWI1OC0wMGQxMDc3ZGM0MTkAAAAA2P///3ZrDgAEAACAAAAAAAQAAAABAE4AQUNTZXR0aW5nSW5kZXhwAIj///9uayAAFZsQ6PGF3QEAAAAAcAgAAAAAAAAAAAAA//////////8CAAAASAUAAJgAAAD/////AAAAAAAAAAAcAAAABAAAAAAAAAAkAAAAODkzZGVlOGUtMmJlZi00MWUwLTg5YzYtYjU1ZDA5Mjk5NjRjAAAAAMD///9sZgcAKAkAADM2NjjICQAAMzY2OGgKAAA0NjVlMAsAADQ2NWXQCwAAODkzZLAMAABiYzUwiA0AAGJlMzPY////dmsOAAQAAIAFAAAABAAAAAEAaQBEQ1NldHRpbmdJbmRleAYAiP///25rIAAVmxDo8YXdAQAAAABwCAAAAAAAAAAAAAD//////////wIAAAB4DQAAmAAAAP////8AAAAAAAAAABwAAAAEAAAAAAAAACQAAABiYzUwMzhmNy0yM2UwLTQ5NjAtOTZkYS0zM2FiYWY1OTM1ZWMAAAAA2P///3ZrDgAEAACAZAAAAAQAAAABADMAQUNTZXR0aW5nSW5kZXgFANj///92aw4ABAAAgGQAAAAEAAAAAQB2AERDU2V0dGluZ0luZGV4AADw////KA0AAFANAAAAAAAAiP///25rIAAVmxDo8YXdAQAAAABwCAAAAAAAAAAAAAD//////////wEAAAAoDgAAmAAAAP////8AAAAAAAAAABwAAAAEAAAAAAAAACQAAABiZTMzNzIzOC0wZDgyLTQxNDYtYTk2MC00ZjM3NDlkNDcwYzcAAAAA2P///3ZrDgAEAACAAQAAAAQAAAABAAcAQUNTZXR0aW5nSW5kZXhGAPj///8ADgAAiP///25rIAAVmxDo8YXdAQAAAAAgAAAAAQAAAAAAAAAgDwAA/////wAAAAD/////mAAAAP////9IAAAAAAAAAAAAAAAAAAAAAAAAACQAAAA3NTE2Yjk1Zi1mNzc2LTQ0NjQtOGM1My0wNjE2N2Y0MGNjOTkAAAAAiP///25rIAAVmxDo8YXdAQAAAAAwDgAAAAAAAAAAAAD//////////wEAAABYDwAAmAAAAP////8AAAAAAAAAABwAAAAEAAAAAAAAACQAAAAzYzBiYzAyMS1jOGE4LTRlMDctYTk3My02YjE0Y2JjYjJiN2UAAAAA8P///2xmAQCoDgAAM2MwYtj///92aw4ABAAAgAAAAAAEAAAAAQAFAEFDU2V0dGluZ0luZGV4rlP4////MA8AAKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+    }
+   ],
+   "active": "d6e0dce8-3c2c-42ce-8039-eefee084ea4b",
+   "active_name": "Sam - Power",
+   "hibernate": false
+  },
+  "servicos": {
+   "ALG": [
+    3,
+    0
+   ],
+   "AMD Crash Defender Service": [
+    4,
+    0
+   ],
+   "AMD External Events Utility": [
+    4,
+    0
+   ],
+   "AppIDSvc": [
+    3,
+    0
+   ],
+   "Appinfo": [
+    3,
+    0
+   ],
+   "AppMgmt": [
+    3,
+    0
+   ],
+   "AppReadiness": [
+    3,
+    0
+   ],
+   "AppXSvc": [
+    3,
+    0
+   ],
+   "aspnet_state": [
+    3,
+    0
+   ],
+   "AudioEndpointBuilder": [
+    2,
+    0
+   ],
+   "Audiosrv": [
+    2,
+    0
+   ],
+   "AxInstSV": [
+    3,
+    0
+   ],
+   "BcastDVRUserService": [
+    3,
+    0
+   ],
+   "BFE": [
+    2,
+    0
+   ],
+   "BITS": [
+    3,
+    0
+   ],
+   "BluetoothUserService": [
+    3,
+    0
+   ],
+   "BrokerInfrastructure": [
+    2,
+    0
+   ],
+   "BTAGService": [
+    3,
+    0
+   ],
+   "BthAvctpSvc": [
+    3,
+    0
+   ],
+   "bthserv": [
+    3,
+    0
+   ],
+   "c2wts": [
+    3,
+    0
+   ],
+   "camsvc": [
+    3,
+    0
+   ],
+   "CaptureService": [
+    3,
+    0
+   ],
+   "cbdhsvc": [
+    3,
+    0
+   ],
+   "CDPSvc": [
+    2,
+    1
+   ],
+   "CDPUserSvc": [
+    2,
+    0
+   ],
+   "CertPropSvc": [
+    3,
+    0
+   ],
+   "ClipSVC": [
+    3,
+    0
+   ],
+   "cloudidsvc": [
+    3,
+    0
+   ],
+   "COMSysApp": [
+    3,
+    0
+   ],
+   "ConsentUxUserSvc": [
+    3,
+    0
+   ],
+   "CoreMessagingRegistrar": [
+    2,
+    0
+   ],
+   "CredentialEnrollmentManagerUserSvc": [
+    3,
+    0
+   ],
+   "CryptSvc": [
+    2,
+    0
+   ],
+   "CscService": [
+    3,
+    0
+   ],
+   "DcomLaunch": [
+    2,
+    0
+   ],
+   "defragsvc": [
+    3,
+    0
+   ],
+   "DeviceAssociationBrokerSvc": [
+    3,
+    0
+   ],
+   "DeviceAssociationService": [
+    2,
+    0
+   ],
+   "DeviceInstall": [
+    3,
+    0
+   ],
+   "DevicePickerUserSvc": [
+    3,
+    0
+   ],
+   "DevicesFlowUserSvc": [
+    3,
+    0
+   ],
+   "DevQueryBroker": [
+    3,
+    0
+   ],
+   "Dhcp": [
+    2,
+    0
+   ],
+   "diagnosticshub.standardcollector.service": [
+    4,
+    0
+   ],
+   "diagsvc": [
+    4,
+    0
+   ],
+   "DiagTrack": [
+    4,
+    0
+   ],
+   "DispBrokerDesktopSvc": [
+    2,
+    1
+   ],
+   "DisplayEnhancementService": [
+    4,
+    0
+   ],
+   "DmEnrollmentSvc": [
+    3,
+    0
+   ],
+   "dmwappushservice": [
+    3,
+    0
+   ],
+   "Dnscache": [
+    2,
+    0
+   ],
+   "DoSvc": [
+    2,
+    1
+   ],
+   "dot3svc": [
+    3,
+    0
+   ],
+   "DPS": [
+    4,
+    0
+   ],
+   "DsmSvc": [
+    3,
+    0
+   ],
+   "DsSvc": [
+    4,
+    0
+   ],
+   "DusmSvc": [
+    4,
+    0
+   ],
+   "Eaphost": [
+    3,
+    0
+   ],
+   "edgeupdate": [
+    4,
+    0
+   ],
+   "edgeupdatem": [
+    4,
+    0
+   ],
+   "EFS": [
+    3,
+    0
+   ],
+   "EntAppSvc": [
+    3,
+    0
+   ],
+   "EventLog": [
+    2,
+    0
+   ],
+   "EventSystem": [
+    2,
+    0
+   ],
+   "fdPHost": [
+    3,
+    0
+   ],
+   "FDResPub": [
+    3,
+    0
+   ],
+   "FontCache": [
+    4,
+    0
+   ],
+   "FontCache3.0.0.0": [
+    3,
+    0
+   ],
+   "FrameServer": [
+    3,
+    0
+   ],
+   "GameInputRedistService": [
+    2,
+    0
+   ],
+   "GameInputSvc": [
+    3,
+    0
+   ],
+   "GamingServices": [
+    2,
+    0
+   ],
+   "GamingServicesNet": [
+    2,
+    0
+   ],
+   "gpsvc": [
+    2,
+    0
+   ],
+   "GraphicsPerfSvc": [
+    3,
+    0
+   ],
+   "hidserv": [
+    3,
+    0
+   ],
+   "HvHost": [
+    3,
+    0
+   ],
+   "icssvc": [
+    3,
+    0
+   ],
+   "IKEEXT": [
+    3,
+    0
+   ],
+   "InstallService": [
+    3,
+    0
+   ],
+   "iphlpsvc": [
+    2,
+    0
+   ],
+   "IpxlatCfgSvc": [
+    3,
+    0
+   ],
+   "jhi_service": [
+    4,
+    0
+   ],
+   "KeyIso": [
+    3,
+    0
+   ],
+   "KtmRm": [
+    3,
+    0
+   ],
+   "LanmanServer": [
+    2,
+    0
+   ],
+   "LanmanWorkstation": [
+    2,
+    0
+   ],
+   "LicenseManager": [
+    3,
+    0
+   ],
+   "lmhosts": [
+    3,
+    0
+   ],
+   "LMS": [
+    4,
+    0
+   ],
+   "LSM": [
+    2,
+    0
+   ],
+   "LxpSvc": [
+    3,
+    0
+   ],
+   "MDCoreSvc": [
+    2,
+    0
+   ],
+   "mpssvc": [
+    2,
+    0
+   ],
+   "MSDTC": [
+    3,
+    0
+   ],
+   "msiserver": [
+    3,
+    0
+   ],
+   "NcaSvc": [
+    3,
+    0
+   ],
+   "NcbService": [
+    3,
+    0
+   ],
+   "NcdAutoSetup": [
+    3,
+    0
+   ],
+   "Netlogon": [
+    3,
+    0
+   ],
+   "Netman": [
+    3,
+    0
+   ],
+   "netprofm": [
+    3,
+    0
+   ],
+   "NetSetupSvc": [
+    3,
+    0
+   ],
+   "NetTcpPortSharing": [
+    4,
+    0
+   ],
+   "NgcCtnrSvc": [
+    3,
+    0
+   ],
+   "NgcSvc": [
+    3,
+    0
+   ],
+   "NlaSvc": [
+    2,
+    0
+   ],
+   "nsi": [
+    2,
+    0
+   ],
+   "OneSyncSvc": [
+    2,
+    1
+   ],
+   "PcaSvc": [
+    3,
+    0
+   ],
+   "PerfHost": [
+    3,
+    0
+   ],
+   "PimIndexMaintenanceSvc": [
+    3,
+    0
+   ],
+   "pla": [
+    3,
+    0
+   ],
+   "PlugPlay": [
+    3,
+    0
+   ],
+   "Power": [
+    2,
+    0
+   ],
+   "PrintNotify": [
+    3,
+    0
+   ],
+   "PrintWorkflowUserSvc": [
+    3,
+    0
+   ],
+   "ProfSvc": [
+    2,
+    0
+   ],
+   "QWAVE": [
+    3,
+    0
+   ],
+   "RasMan": [
+    2,
+    0
+   ],
+   "RemoteAccess": [
+    4,
+    0
+   ],
+   "RmSvc": [
+    3,
+    0
+   ],
+   "RpcEptMapper": [
+    2,
+    0
+   ],
+   "RpcSs": [
+    2,
+    0
+   ],
+   "RstMwService": [
+    2,
+    0
+   ],
+   "SamSs": [
+    2,
+    0
+   ],
+   "SCardSvr": [
+    3,
+    0
+   ],
+   "ScDeviceEnum": [
+    3,
+    0
+   ],
+   "Schedule": [
+    2,
+    0
+   ],
+   "SCPolicySvc": [
+    3,
+    0
+   ],
+   "seclogon": [
+    3,
+    0
+   ],
+   "SecurityHealthService": [
+    3,
+    0
+   ],
+   "SENS": [
+    2,
+    0
+   ],
+   "Sense": [
+    3,
+    0
+   ],
+   "SensorDataService": [
+    4,
+    0
+   ],
+   "SensorService": [
+    4,
+    0
+   ],
+   "SensrSvc": [
+    4,
+    0
+   ],
+   "SessionEnv": [
+    3,
+    0
+   ],
+   "SgrmBroker": [
+    2,
+    1
+   ],
+   "SharedAccess": [
+    3,
+    0
+   ],
+   "ShellHWDetection": [
+    4,
+    0
+   ],
+   "SmsRouter": [
+    3,
+    0
+   ],
+   "SNMPTRAP": [
+    3,
+    0
+   ],
+   "Spooler": [
+    2,
+    0
+   ],
+   "sppsvc": [
+    2,
+    1
+   ],
+   "SSDPSRV": [
+    3,
+    0
+   ],
+   "ssh-agent": [
+    4,
+    0
+   ],
+   "SstpSvc": [
+    3,
+    0
+   ],
+   "StateRepository": [
+    3,
+    0
+   ],
+   "stisvc": [
+    3,
+    0
+   ],
+   "StorSvc": [
+    2,
+    1
+   ],
+   "svsvc": [
+    3,
+    0
+   ],
+   "swprv": [
+    3,
+    0
+   ],
+   "SysMain": [
+    2,
+    0
+   ],
+   "SystemEventsBroker": [
+    2,
+    0
+   ],
+   "TabletInputService": [
+    3,
+    0
+   ],
+   "TermService": [
+    3,
+    0
+   ],
+   "Themes": [
+    4,
+    0
+   ],
+   "TimeBrokerSvc": [
+    3,
+    0
+   ],
+   "TokenBroker": [
+    3,
+    0
+   ],
+   "TrkWks": [
+    2,
+    0
+   ],
+   "TrustedInstaller": [
+    3,
+    0
+   ],
+   "tzautoupdate": [
+    4,
+    0
+   ],
+   "UdkUserSvc": [
+    3,
+    0
+   ],
+   "uhssvc": [
+    4,
+    0
+   ],
+   "UmRdpService": [
+    3,
+    0
+   ],
+   "UnistoreSvc": [
+    3,
+    0
+   ],
+   "upnphost": [
+    3,
+    0
+   ],
+   "UserDataSvc": [
+    3,
+    0
+   ],
+   "UserManager": [
+    2,
+    0
+   ],
+   "UsoSvc": [
+    2,
+    1
+   ],
+   "VaultSvc": [
+    3,
+    0
+   ],
+   "vds": [
+    3,
+    0
+   ],
+   "vmicguestinterface": [
+    3,
+    0
+   ],
+   "vmicheartbeat": [
+    3,
+    0
+   ],
+   "vmickvpexchange": [
+    3,
+    0
+   ],
+   "vmicrdv": [
+    3,
+    0
+   ],
+   "vmicshutdown": [
+    3,
+    0
+   ],
+   "vmictimesync": [
+    3,
+    0
+   ],
+   "vmicvmsession": [
+    3,
+    0
+   ],
+   "vmicvss": [
+    3,
+    0
+   ],
+   "VSS": [
+    3,
+    0
+   ],
+   "W32Time": [
+    3,
+    0
+   ],
+   "WaaSMedicSvc": [
+    3,
+    0
+   ],
+   "WbioSrvc": [
+    3,
+    0
+   ],
+   "Wcmsvc": [
+    2,
+    0
+   ],
+   "WdiServiceHost": [
+    4,
+    0
+   ],
+   "WdiSystemHost": [
+    4,
+    0
+   ],
+   "WdNisSvc": [
+    3,
+    0
+   ],
+   "WebClient": [
+    3,
+    0
+   ],
+   "Wecsvc": [
+    4,
+    0
+   ],
+   "WEPHOSTSVC": [
+    3,
+    0
+   ],
+   "WFDSConMgrSvc": [
+    3,
+    0
+   ],
+   "WiaRpc": [
+    3,
+    0
+   ],
+   "WinDefend": [
+    2,
+    0
+   ],
+   "WinHttpAutoProxySvc": [
+    3,
+    0
+   ],
+   "Winmgmt": [
+    2,
+    0
+   ],
+   "WlanSvc": [
+    3,
+    0
+   ],
+   "wlidsvc": [
+    3,
+    0
+   ],
+   "WManSvc": [
+    3,
+    0
+   ],
+   "wmiApSrv": [
+    3,
+    0
+   ],
+   "WMIRegistrationService": [
+    4,
+    0
+   ],
+   "WpnUserService": [
+    2,
+    0
+   ],
+   "wscsvc": [
+    2,
+    1
+   ],
+   "wuauserv": [
+    3,
+    0
+   ],
+   "WwanSvc": [
+    3,
+    0
+   ],
+   "XblAuthManager": [
+    3,
+    0
+   ],
+   "XblGameSave": [
+    3,
+    0
+   ],
+   "XboxGipSvc": [
+    3,
+    0
+   ],
+   "XboxNetApiSvc": [
+    3,
+    0
+   ]
+  },
+  "tarefas": {
+   "\\AMDInstallLauncher": false,
+   "\\BraveSoftwareUpdateTaskMachineCore{C8AE77DE-3F73-459D-932E-5E248AC74227}": false,
+   "\\BraveSoftwareUpdateTaskMachineUA{5392EC93-1B55-417F-8187-2A2E7CCB6CAB}": false,
+   "\\MicrosoftEdgeUpdateTaskMachineCore{61271A97-B41F-407C-9605-1D90AB556E68}": false,
+   "\\MicrosoftEdgeUpdateTaskMachineUA{2F934E5E-7617-40A6-8FDC-6BFA5D8AF7AE}": false,
+   "\\ModifyLinkUpdate": false,
+   "\\StartCN": false,
+   "\\StartDVR": false,
+   "\\update-sys": false,
+   "\\GoogleSystem\\GoogleUpdater\\GoogleUpdaterTaskSystem152.0.7933.0{9CE2643F-B981-4DF4-B345-84108DCDDBD2}": false,
+   "\\Microsoft\\Windows\\Active Directory Rights Management Services Client\\AD RMS Rights Policy Template Management (Automated)": false,
+   "\\Microsoft\\Windows\\AppID\\PolicyConverter": false,
+   "\\Microsoft\\Windows\\AppID\\VerifiedPublisherCertStoreCheck": false,
+   "\\Microsoft\\Windows\\Clip\\License Validation": false,
+   "\\Microsoft\\Windows\\Clip\\LicenseImdsIntegration": false,
+   "\\Microsoft\\Windows\\DiskDiagnostic\\Microsoft-Windows-DiskDiagnosticResolver": false,
+   "\\Microsoft\\Windows\\InstallService\\WakeUpAndContinueUpdates": false,
+   "\\Microsoft\\Windows\\InstallService\\WakeUpAndScanForUpdates": false,
+   "\\Microsoft\\Windows\\Management\\Autopilot\\DetectHardwareChange": false,
+   "\\Microsoft\\Windows\\Management\\Autopilot\\RemediateHardwareChange": false,
+   "\\Microsoft\\Windows\\Management\\Provisioning\\Retry": false,
+   "\\Microsoft\\Windows\\Management\\Provisioning\\RunOnReboot": false,
+   "\\Microsoft\\Windows\\Offline Files\\Background Synchronization": false,
+   "\\Microsoft\\Windows\\Offline Files\\Logon Synchronization": false,
+   "\\Microsoft\\Windows\\SoftwareProtectionPlatform\\SvcRestartTaskLogon": false,
+   "\\Microsoft\\Windows\\SoftwareProtectionPlatform\\SvcRestartTaskNetwork": false,
+   "\\Microsoft\\Windows\\Subscription\\LicenseAcquisition": false,
+   "\\Microsoft\\Windows\\Sysmain\\HybridDriveCachePrepopulate": false,
+   "\\Microsoft\\Windows\\Sysmain\\HybridDriveCacheRebalance": false,
+   "\\Microsoft\\Windows\\UNP\\RunUpdateNotificationMgr": false,
+   "\\Microsoft\\Windows\\UpdateOrchestrator\\Reboot_AC": false,
+   "\\Microsoft\\Windows\\UpdateOrchestrator\\Reboot_Battery": false,
+   "\\Microsoft\\Windows\\UpdateOrchestrator\\Schedule Maintenance Work": false,
+   "\\Microsoft\\Windows\\UpdateOrchestrator\\Schedule Wake To Work": false,
+   "\\Microsoft\\Windows\\UpdateOrchestrator\\Schedule Work": false,
+   "\\Microsoft\\Windows\\User Profile Service\\HiveUploadTask": false,
+   "\\Microsoft\\Windows\\WaaSMedic\\MaintenanceWork": false,
+   "\\Microsoft\\Windows\\Workplace Join\\Automatic-Device-Join": false,
+   "\\Microsoft\\Windows\\Workplace Join\\Device-Sync": false,
+   "\\Microsoft\\Windows\\Workplace Join\\Recovery-Check": false
+  },
+  "dns": {
+   "*": [
+    "1.1.1.1",
+    "1.0.0.1"
+   ]
+  },
+  "tcp": [
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Services\\Tcpip\\Parameters",
+    "DisableTaskOffload",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Services\\Tcpip\\Parameters",
+    "TcpAckFrequency",
+    null,
+    null
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Services\\Tcpip\\Parameters",
+    "TCPNoDelay",
+    null,
+    null
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Services\\Tcpip\\Parameters",
+    "DefaultTTL",
+    null,
+    null
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Services\\Tcpip\\Parameters",
+    "Tcp1323Opts",
+    null,
+    null
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Services\\Tcpip\\Parameters",
+    "MaxUserPort",
+    null,
+    null
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Services\\Tcpip\\Parameters",
+    "TcpTimedWaitDelay",
+    null,
+    null
+   ]
+  ],
+  "bcd": {
+   "disabledynamictick": "Yes",
+   "useplatformclock": "No",
+   "useplatformtick": "No",
+   "tscsyncpolicy": "Enhanced",
+   "hypervisorlaunchtype": null,
+   "nx": "OptIn",
+   "x2apicpolicy": null,
+   "uselegacyapicmode": null,
+   "bootmenupolicy": "Legacy",
+   "quietboot": null,
+   "bootux": null,
+   "increaseuserva": null,
+   "linearaddress57": null,
+   "vsmlaunchtype": null,
+   "isolatedcontext": "No",
+   "allowedinmemorysettings": null,
+   "msi": null,
+   "configaccesspolicy": null,
+   "usephysicaldestination": null,
+   "usefirmwarepcisettings": null,
+   "avoidlowmemory": null,
+   "nolowmem": null,
+   "firstmegabytepolicy": null
+  },
+  "recursos": {
+   "LegacyComponents": "Disabled",
+   "DirectPlay": "Disabled",
+   "Windows-Identity-Foundation": "Enabled",
+   "NetFx3": "Enabled",
+   "WCF-HTTP-Activation": "Disabled",
+   "WCF-NonHTTP-Activation": "Disabled",
+   "WCF-Services45": "Enabled",
+   "WCF-HTTP-Activation45": "Disabled",
+   "WCF-TCP-Activation45": "Disabled",
+   "WCF-Pipe-Activation45": "Disabled",
+   "WCF-MSMQ-Activation45": "Disabled",
+   "WCF-TCP-PortSharing45": "Enabled",
+   "MediaPlayback": "Enabled",
+   "AppServerClient": "Disabled",
+   "Printing-PrintToPDFServices-Features": "Enabled",
+   "Windows-Defender-Default-Definitions": "Enabled",
+   "Printing-XPSServices-Features": "Enabled",
+   "Microsoft-SnippingTool": "Disabled",
+   "TelnetClient": "Disabled",
+   "Microsoft-RemoteDesktopConnection": "Disabled",
+   "Printing-Foundation-Features": "Enabled",
+   "Printing-Foundation-InternetPrinting-Client": "Enabled",
+   "Printing-Foundation-LPDPrintService": "Disabled",
+   "Printing-Foundation-LPRPortMonitor": "Disabled",
+   "MicrosoftWindowsPowerShellV2Root": "Enabled",
+   "MicrosoftWindowsPowerShellV2": "Enabled",
+   "Microsoft-Windows-Subsystem-Linux": "Disabled",
+   "HypervisorPlatform": "Disabled",
+   "VirtualMachinePlatform": "Disabled",
+   "Containers-DisposableClientVM": "Disabled",
+   "Microsoft-Hyper-V-All": "Disabled",
+   "Microsoft-Hyper-V": "Disabled",
+   "Microsoft-Hyper-V-Tools-All": "Disabled",
+   "Microsoft-Hyper-V-Management-PowerShell": "Disabled",
+   "Microsoft-Hyper-V-Hypervisor": "Disabled",
+   "Microsoft-Hyper-V-Services": "Disabled",
+   "Microsoft-Hyper-V-Management-Clients": "Disabled",
+   "HostGuardian": "Disabled",
+   "DirectoryServices-ADAM-Client": "Disabled",
+   "Windows-Defender-ApplicationGuard": "Disabled",
+   "NetFx4-AdvSrvs": "Enabled",
+   "NetFx4Extended-ASPNET45": "Enabled",
+   "Containers": "Disabled",
+   "SMB1Protocol": "Disabled",
+   "SMB1Protocol-Client": "Disabled",
+   "SMB1Protocol-Server": "Disabled",
+   "SMB1Protocol-Deprecation": "Disabled",
+   "MSMQ-Container": "Disabled",
+   "MSMQ-DCOMProxy": "Disabled",
+   "MSMQ-Server": "Disabled",
+   "MSMQ-ADIntegration": "Disabled",
+   "MSMQ-HTTP": "Disabled",
+   "MSMQ-Multicast": "Disabled",
+   "MSMQ-Triggers": "Disabled"
+  },
+  "explorer-sistema": [
+   [
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\FlyoutMenuSettings",
+    "ShowSleepOption",
+    4,
+    0
+   ],
+   [
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\FlyoutMenuSettings",
+    "ShowHibernateOption",
+    4,
+    0
+   ],
+   [
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\FlyoutMenuSettings",
+    "ShowLockOption",
+    4,
+    0
+   ],
+   [
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer",
+    "DisableEdgeDesktopShortcutCreation",
+    4,
+    1
+   ],
+   [
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\FolderDescriptions\\{0ddd015d-b06c-45d5-8c4c-f59713854639}\\PropertyBag",
+    "ThisPCPolicy",
+    1,
+    "Hide"
+   ],
+   [
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\FolderDescriptions\\{18989B1D-99B5-455B-841C-AB7C74E4DDFC}\\PropertyBag",
+    "ThisPCPolicy",
+    1,
+    "Hide"
+   ],
+   [
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\FolderDescriptions\\{33E28130-4E1E-4676-835A-98395C3BC3BB}\\PropertyBag",
+    "ThisPCPolicy",
+    1,
+    "Hide"
+   ],
+   [
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\FolderDescriptions\\{35286a68-3c57-41a1-bbb1-0eae73d76c95}\\PropertyBag",
+    "ThisPCPolicy",
+    1,
+    "Hide"
+   ],
+   [
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\FolderDescriptions\\{374DE290-123F-4565-9164-39C4925E467B}\\PropertyBag",
+    "ThisPCPolicy",
+    1,
+    "Hide"
+   ],
+   [
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\FolderDescriptions\\{4BD8D571-6D19-48D3-BE97-422220080E43}\\PropertyBag",
+    "ThisPCPolicy",
+    1,
+    "Hide"
+   ],
+   [
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\FolderDescriptions\\{7d83ee9b-2244-4e70-b1f5-5393042af1e4}\\PropertyBag",
+    "ThisPCPolicy",
+    1,
+    "Hide"
+   ],
+   [
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\FolderDescriptions\\{a0c69a99-21c8-4671-8703-7934162fcf1d}\\PropertyBag",
+    "ThisPCPolicy",
+    1,
+    "Hide"
+   ],
+   [
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\FolderDescriptions\\{B4BFCC3A-DB2C-424C-B029-7FE99A87C641}\\PropertyBag",
+    "ThisPCPolicy",
+    1,
+    "Hide"
+   ],
+   [
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\FolderDescriptions\\{f42ee2d3-909f-4907-8871-4c22fc0bf756}\\PropertyBag",
+    "ThisPCPolicy",
+    1,
+    "Hide"
+   ],
+   [
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\FolderDescriptions\\{FDD39AD0-238F-46AF-ADB4-6C85480369C7}\\PropertyBag",
+    "ThisPCPolicy",
+    1,
+    "Hide"
+   ],
+   [
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Shell Extensions\\Blocked",
+    "{e2bf9676-5f8f-435c-97eb-11607a5bedf7}",
+    1,
+    ""
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\PolicyManager\\current\\device\\Start",
+    "HideSwitchAccount",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\PolicyManager\\current\\device\\Start",
+    "HideHibernate",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\PolicyManager\\current\\device\\Start",
+    "HideSleep",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\PolicyManager\\current\\device\\Start",
+    "HideFrequentlyUsedApps",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\PolicyManager\\current\\device\\Start",
+    "AllowPinnedFolderSettings",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\PolicyManager\\current\\device\\Start",
+    "AllowPinnedFolderSettings_ProviderSet",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\PolicyManager\\current\\device\\Start",
+    "AllowPinnedFolderDocuments",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\PolicyManager\\current\\device\\Start",
+    "AllowPinnedFolderDocuments_ProviderSet",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\PolicyManager\\current\\device\\Start",
+    "AllowPinnedFolderFileExplorer",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\PolicyManager\\current\\device\\Start",
+    "AllowPinnedFolderFileExplorer_ProviderSet",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\PolicyManager\\current\\device\\Start",
+    "AllowPinnedFolderPictures",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\PolicyManager\\current\\device\\Start",
+    "AllowPinnedFolderPictures_ProviderSet",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\PolicyManager\\current\\device\\Start",
+    "AllowPinnedFolderMusic",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\PolicyManager\\current\\device\\Start",
+    "AllowPinnedFolderMusic_ProviderSet",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\PolicyManager\\current\\device\\Start",
+    "AllowPinnedFolderPersonalFolder",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\PolicyManager\\current\\device\\Start",
+    "AllowPinnedFolderPersonalFolder_ProviderSet",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\PolicyManager\\current\\device\\Start",
+    "AllowPinnedFolderVideos",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\PolicyManager\\current\\device\\Start",
+    "AllowPinnedFolderVideos_ProviderSet",
+    4,
+    1
+   ]
+  ],
+  "drivers-entrada": [
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Services\\kbdclass\\Parameters",
+    "ConnectMultiplePorts",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Services\\kbdclass\\Parameters",
+    "KeyboardDeviceBaseName",
+    1,
+    "KeyboardClass"
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Services\\kbdclass\\Parameters",
+    "MaximumPortsServiced",
+    4,
+    3
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Services\\kbdclass\\Parameters",
+    "SendOutputToAllPorts",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Services\\mouhid\\Parameters",
+    "UseOnlyMice",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Services\\mouhid\\Parameters",
+    "TreatAbsoluteAsRelative",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Services\\mouhid\\Parameters",
+    "TreatAbsolutePointerAsAbsolute",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Services\\kbdhid\\Parameters",
+    "WorkNicely",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Services\\i8042prt\\Parameters",
+    "PollingIterations",
+    4,
+    12000
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Services\\i8042prt\\Parameters",
+    "PollingIterationsMaximum",
+    4,
+    12000
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Services\\i8042prt\\Parameters",
+    "ResendIterations",
+    4,
+    3
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Services\\i8042prt\\Parameters",
+    "SampleRate",
+    null,
+    null
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Services\\i8042prt\\Parameters",
+    "MouseResolution",
+    null,
+    null
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Services\\i8042prt\\Parameters",
+    "MouseSynchIn100ns",
+    null,
+    null
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Services\\i8042prt\\Parameters",
+    "MouseDataQueueSize",
+    null,
+    null
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Services\\i8042prt\\Parameters",
+    "KeyboardDataQueueSize",
+    null,
+    null
+   ]
+  ],
+  "usb-energia": [
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_046D&PID_C094&MI_00\\instancia-1\\Device Parameters",
+    "EnhancedPowerManagementEnabled",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_046D&PID_C094&MI_00\\instancia-1\\Device Parameters",
+    "AllowIdleIrpInD3",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_046D&PID_C094&MI_00\\instancia-1\\Device Parameters",
+    "SelectiveSuspendEnabled",
+    3,
+    "00"
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_046D&PID_C094&MI_01\\instancia-1\\Device Parameters",
+    "EnhancedPowerManagementEnabled",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_046D&PID_C094&MI_01\\instancia-1\\Device Parameters",
+    "AllowIdleIrpInD3",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_046D&PID_C094&MI_01\\instancia-1\\Device Parameters",
+    "SelectiveSuspendEnabled",
+    3,
+    "00"
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_046D&PID_C094&MI_02\\instancia-1\\Device Parameters",
+    "EnhancedPowerManagementEnabled",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_046D&PID_C094&MI_02\\instancia-1\\Device Parameters",
+    "AllowIdleIrpInD3",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_046D&PID_C094&MI_02\\instancia-1\\Device Parameters",
+    "SelectiveSuspendEnabled",
+    3,
+    "00"
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_046D&PID_C339&MI_00\\instancia-1\\Device Parameters",
+    "EnhancedPowerManagementEnabled",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_046D&PID_C339&MI_00\\instancia-1\\Device Parameters",
+    "AllowIdleIrpInD3",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_046D&PID_C339&MI_00\\instancia-1\\Device Parameters",
+    "SelectiveSuspendEnabled",
+    3,
+    "00"
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_046D&PID_C339&MI_00\\instancia-1\\Device Parameters",
+    "SelectiveSuspendOn",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_046D&PID_C339&MI_01\\instancia-1\\Device Parameters",
+    "EnhancedPowerManagementEnabled",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_046D&PID_C339&MI_01\\instancia-1\\Device Parameters",
+    "AllowIdleIrpInD3",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_046D&PID_C339&MI_01\\instancia-1\\Device Parameters",
+    "SelectiveSuspendEnabled",
+    3,
+    "00"
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_046D&PID_C339&MI_01\\instancia-1\\Device Parameters",
+    "SelectiveSuspendOn",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_046D&PID_C547&MI_00\\instancia-1\\Device Parameters",
+    "EnhancedPowerManagementEnabled",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_046D&PID_C547&MI_00\\instancia-1\\Device Parameters",
+    "AllowIdleIrpInD3",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_046D&PID_C547&MI_00\\instancia-1\\Device Parameters",
+    "SelectiveSuspendEnabled",
+    3,
+    "00"
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_046D&PID_C547&MI_00\\instancia-1\\Device Parameters",
+    "SelectiveSuspendOn",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_046D&PID_C547&MI_00\\instancia-2\\Device Parameters",
+    "EnhancedPowerManagementEnabled",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_046D&PID_C547&MI_00\\instancia-2\\Device Parameters",
+    "AllowIdleIrpInD3",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_046D&PID_C547&MI_00\\instancia-2\\Device Parameters",
+    "SelectiveSuspendEnabled",
+    3,
+    "00"
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_046D&PID_C547&MI_01\\instancia-1\\Device Parameters",
+    "EnhancedPowerManagementEnabled",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_046D&PID_C547&MI_01\\instancia-1\\Device Parameters",
+    "AllowIdleIrpInD3",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_046D&PID_C547&MI_01\\instancia-1\\Device Parameters",
+    "SelectiveSuspendEnabled",
+    3,
+    "00"
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_046D&PID_C547&MI_01\\instancia-1\\Device Parameters",
+    "SelectiveSuspendOn",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_046D&PID_C547&MI_01\\instancia-2\\Device Parameters",
+    "EnhancedPowerManagementEnabled",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_046D&PID_C547&MI_01\\instancia-2\\Device Parameters",
+    "AllowIdleIrpInD3",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_046D&PID_C547&MI_01\\instancia-2\\Device Parameters",
+    "SelectiveSuspendEnabled",
+    3,
+    "00"
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_046D&PID_C547&MI_02\\instancia-1\\Device Parameters",
+    "EnhancedPowerManagementEnabled",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_046D&PID_C547&MI_02\\instancia-1\\Device Parameters",
+    "AllowIdleIrpInD3",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_046D&PID_C547&MI_02\\instancia-1\\Device Parameters",
+    "SelectiveSuspendEnabled",
+    3,
+    "00"
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_046D&PID_C547&MI_02\\instancia-1\\Device Parameters",
+    "SelectiveSuspendOn",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_046D&PID_C547&MI_02\\instancia-2\\Device Parameters",
+    "EnhancedPowerManagementEnabled",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_046D&PID_C547&MI_02\\instancia-2\\Device Parameters",
+    "AllowIdleIrpInD3",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_046D&PID_C547&MI_02\\instancia-2\\Device Parameters",
+    "SelectiveSuspendEnabled",
+    3,
+    "00"
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_054C&PID_09CC&MI_03\\instancia-1\\Device Parameters",
+    "EnhancedPowerManagementEnabled",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_054C&PID_09CC&MI_03\\instancia-1\\Device Parameters",
+    "AllowIdleIrpInD3",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_054C&PID_09CC&MI_03\\instancia-1\\Device Parameters",
+    "SelectiveSuspendEnabled",
+    3,
+    "00"
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_054C&PID_09CC&MI_03\\instancia-1\\Device Parameters",
+    "SelectiveSuspendOn",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_0A12&PID_0001\\instancia-1\\Device Parameters",
+    "DeviceSelectiveSuspended",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_3142&PID_A010\\instancia-1\\Device Parameters",
+    "DeviceSelectiveSuspended",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_3142&PID_A010&MI_03\\instancia-1\\Device Parameters",
+    "EnhancedPowerManagementEnabled",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_3142&PID_A010&MI_03\\instancia-1\\Device Parameters",
+    "AllowIdleIrpInD3",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_3142&PID_A010&MI_03\\instancia-1\\Device Parameters",
+    "SelectiveSuspendEnabled",
+    3,
+    "00"
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_3142&PID_A010&MI_03\\instancia-1\\Device Parameters",
+    "SelectiveSuspendOn",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_3142&PID_A010&MI_04\\instancia-1\\Device Parameters",
+    "EnhancedPowerManagementEnabled",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_3142&PID_A010&MI_04\\instancia-1\\Device Parameters",
+    "AllowIdleIrpInD3",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_3142&PID_A010&MI_04\\instancia-1\\Device Parameters",
+    "SelectiveSuspendEnabled",
+    3,
+    "00"
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_3142&PID_A010&MI_04\\instancia-1\\Device Parameters",
+    "SelectiveSuspendOn",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_3151&PID_503A&MI_00\\instancia-1\\Device Parameters",
+    "EnhancedPowerManagementEnabled",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_3151&PID_503A&MI_00\\instancia-1\\Device Parameters",
+    "AllowIdleIrpInD3",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_3151&PID_503A&MI_00\\instancia-1\\Device Parameters",
+    "SelectiveSuspendEnabled",
+    3,
+    "00"
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_3151&PID_503A&MI_01\\instancia-1\\Device Parameters",
+    "EnhancedPowerManagementEnabled",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_3151&PID_503A&MI_01\\instancia-1\\Device Parameters",
+    "AllowIdleIrpInD3",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_3151&PID_503A&MI_01\\instancia-1\\Device Parameters",
+    "SelectiveSuspendEnabled",
+    3,
+    "00"
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_3151&PID_503A&MI_02\\instancia-1\\Device Parameters",
+    "EnhancedPowerManagementEnabled",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_3151&PID_503A&MI_02\\instancia-1\\Device Parameters",
+    "AllowIdleIrpInD3",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_3151&PID_503A&MI_02\\instancia-1\\Device Parameters",
+    "SelectiveSuspendEnabled",
+    3,
+    "00"
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_3151&PID_503D&MI_00\\instancia-1\\Device Parameters",
+    "EnhancedPowerManagementEnabled",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_3151&PID_503D&MI_00\\instancia-1\\Device Parameters",
+    "AllowIdleIrpInD3",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_3151&PID_503D&MI_00\\instancia-1\\Device Parameters",
+    "SelectiveSuspendEnabled",
+    3,
+    "00"
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_3151&PID_503D&MI_01\\instancia-1\\Device Parameters",
+    "EnhancedPowerManagementEnabled",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_3151&PID_503D&MI_01\\instancia-1\\Device Parameters",
+    "AllowIdleIrpInD3",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_3151&PID_503D&MI_01\\instancia-1\\Device Parameters",
+    "SelectiveSuspendEnabled",
+    3,
+    "00"
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_3151&PID_503D&MI_02\\instancia-1\\Device Parameters",
+    "EnhancedPowerManagementEnabled",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_3151&PID_503D&MI_02\\instancia-1\\Device Parameters",
+    "AllowIdleIrpInD3",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_3151&PID_503D&MI_02\\instancia-1\\Device Parameters",
+    "SelectiveSuspendEnabled",
+    3,
+    "00"
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\ROOT_HUB30\\instancia-1\\Device Parameters\\WDF",
+    "IdleInWorkingState",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_05E3&PID_0608\\instancia-1\\Device Parameters\\WDF",
+    "IdleInWorkingState",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\PCI\\VEN_8086&DEV_43C8&SUBSYS_9D221462&REV_11\\instancia-1\\Device Parameters\\WDF",
+    "IdleInWorkingState",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\PCI\\VEN_8086&DEV_43E0&SUBSYS_7D221462&REV_11\\instancia-1\\Device Parameters\\WDF",
+    "IdleInWorkingState",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\PCI\\VEN_8086&DEV_43ED&SUBSYS_7D221462&REV_11\\instancia-1\\Device Parameters\\WDF",
+    "IdleInWorkingState",
+    4,
+    0
+   ]
+  ],
+  "kernel": [
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\kernel",
+    "DpcWatchdogProfileOffset",
+    4,
+    10000
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\kernel",
+    "DpcWatchDogPeriod",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\kernel",
+    "ThreadDpcEnable",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Executive",
+    "AdditionalCriticalWorkerThreads",
+    4,
+    12
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Executive",
+    "AdditionalDelayedWorkerThreads",
+    4,
+    12
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power",
+    "Class1InitialUnparkCount",
+    4,
+    64
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power",
+    "EnergyEstimationEnabled",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power",
+    "EventProcessorEnabled",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power",
+    "PerfCalculateActualUtilization",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power",
+    "MfBufferingThreshold",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power",
+    "TimerRebaseThresholdOnDripsExit",
+    4,
+    60
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power",
+    "CoalescingTimerInterval",
+    null,
+    null
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power",
+    "ExitLatency",
+    null,
+    null
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power",
+    "ExitLatencyCheckEnabled",
+    null,
+    null
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power",
+    "Latency",
+    null,
+    null
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power",
+    "LatencyToleranceDefault",
+    null,
+    null
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power",
+    "LatencyToleranceFSVP",
+    null,
+    null
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power",
+    "LatencyTolerancePerfOverride",
+    null,
+    null
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power",
+    "LatencyToleranceScreenOffIR",
+    null,
+    null
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power",
+    "LatencyToleranceVSyncEnabled",
+    null,
+    null
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power",
+    "RtlCapabilityCheckLatency",
+    null,
+    null
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Session Manager",
+    "CoalescingTimerInterval",
+    null,
+    null
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Power",
+    "CoalescingTimerInterval",
+    null,
+    null
+   ]
+  ],
+  "interrupcoes": [
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\PCI\\VEN_1002&DEV_73EF&SUBSYS_65021EAE&REV_C1\\instancia-1\\Device Parameters\\Interrupt Management\\MessageSignaledInterruptProperties",
+    "MSISupported",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\PCI\\VEN_1002&DEV_73EF&SUBSYS_65021EAE&REV_C1\\instancia-1\\Device Parameters\\Interrupt Management\\MessageSignaledInterruptProperties",
+    "MessageNumberLimit",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\PCI\\VEN_1002&DEV_AB28&SUBSYS_AB281002&REV_00\\instancia-1\\Device Parameters\\Interrupt Management\\MessageSignaledInterruptProperties",
+    "MSISupported",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\PCI\\VEN_15B7&DEV_5019&SUBSYS_501915B7&REV_01\\instancia-1\\Device Parameters\\Interrupt Management\\MessageSignaledInterruptProperties",
+    "MSISupported",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\PCI\\VEN_15B7&DEV_5019&SUBSYS_501915B7&REV_01\\instancia-1\\Device Parameters\\Interrupt Management\\MessageSignaledInterruptProperties",
+    "MessageNumberLimit",
+    4,
+    65
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\PCI\\VEN_8086&DEV_0D4F&SUBSYS_7D221462&REV_11\\instancia-1\\Device Parameters\\Interrupt Management\\MessageSignaledInterruptProperties",
+    "MSISupported",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\PCI\\VEN_8086&DEV_0D4F&SUBSYS_7D221462&REV_11\\instancia-1\\Device Parameters\\Interrupt Management\\MessageSignaledInterruptProperties",
+    "MessageNumberLimit",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\PCI\\VEN_8086&DEV_43C8&SUBSYS_9D221462&REV_11\\instancia-1\\Device Parameters\\Interrupt Management\\MessageSignaledInterruptProperties",
+    "MSISupported",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\PCI\\VEN_8086&DEV_43D2&SUBSYS_7D221462&REV_11\\instancia-1\\Device Parameters\\Interrupt Management\\MessageSignaledInterruptProperties",
+    "MSISupported",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\PCI\\VEN_8086&DEV_43D2&SUBSYS_7D221462&REV_11\\instancia-1\\Device Parameters\\Interrupt Management\\MessageSignaledInterruptProperties",
+    "MessageNumberLimit",
+    4,
+    5
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\PCI\\VEN_8086&DEV_43E0&SUBSYS_7D221462&REV_11\\instancia-1\\Device Parameters\\Interrupt Management\\MessageSignaledInterruptProperties",
+    "MSISupported",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\PCI\\VEN_8086&DEV_43ED&SUBSYS_7D221462&REV_11\\instancia-1\\Device Parameters\\Interrupt Management\\MessageSignaledInterruptProperties",
+    "MSISupported",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\PCI\\VEN_1002&DEV_73EF&SUBSYS_65021EAE&REV_C1\\instancia-1\\Device Parameters\\Interrupt Management\\Affinity Policy",
+    "DevicePolicy",
+    4,
+    4
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\PCI\\VEN_1002&DEV_73EF&SUBSYS_65021EAE&REV_C1\\instancia-1\\Device Parameters\\Interrupt Management\\Affinity Policy",
+    "DevicePriority",
+    4,
+    3
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\PCI\\VEN_1002&DEV_73EF&SUBSYS_65021EAE&REV_C1\\instancia-1\\Device Parameters\\Interrupt Management\\Affinity Policy",
+    "AssignmentSetOverride",
+    3,
+    "FC0F"
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\PCI\\VEN_15B7&DEV_5019&SUBSYS_501915B7&REV_01\\instancia-1\\Device Parameters\\Interrupt Management\\Affinity Policy",
+    "DevicePolicy",
+    4,
+    5
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\PCI\\VEN_15B7&DEV_5019&SUBSYS_501915B7&REV_01\\instancia-1\\Device Parameters\\Interrupt Management\\Affinity Policy",
+    "DevicePriority",
+    4,
+    3
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\PCI\\VEN_8086&DEV_43D2&SUBSYS_7D221462&REV_11\\instancia-1\\Device Parameters\\Interrupt Management\\Affinity Policy",
+    "DevicePolicy",
+    4,
+    4
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\PCI\\VEN_8086&DEV_43D2&SUBSYS_7D221462&REV_11\\instancia-1\\Device Parameters\\Interrupt Management\\Affinity Policy",
+    "DevicePriority",
+    4,
+    3
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\PCI\\VEN_8086&DEV_43D2&SUBSYS_7D221462&REV_11\\instancia-1\\Device Parameters\\Interrupt Management\\Affinity Policy",
+    "AssignmentSetOverride",
+    3,
+    "FE0F000000000000"
+   ]
+  ],
+  "avisos": [
+   [
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer",
+    "SmartScreenEnabled",
+    1,
+    "Off"
+   ],
+   [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\Associations",
+    "LowRiskFileTypes",
+    1,
+    ".cmd;.bat;.exe;.vbs;.reg"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows Defender Security Center\\Notifications",
+    "DisableNotifications",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows Defender Security Center\\Notifications",
+    "DisableEnhancedNotifications",
+    4,
+    1
+   ]
+  ],
+  "energia-opcoes": [
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\0012ee47-9041-4b5d-9b77-535fba8b1442\\0b2d69d7-a2a1-449c-9680-f91c70521c60",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\0012ee47-9041-4b5d-9b77-535fba8b1442\\4016abef-65af-42a2-9939-45cb45e92634",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\0012ee47-9041-4b5d-9b77-535fba8b1442\\51dea550-bb38-4bc4-991b-eacf37be5ec8",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\0012ee47-9041-4b5d-9b77-535fba8b1442\\54bbd65b-b333-4808-ae71-461b696bf60e",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\0012ee47-9041-4b5d-9b77-535fba8b1442\\5e8c011f-01bc-4821-b947-deffa95af8d2",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\0012ee47-9041-4b5d-9b77-535fba8b1442\\6738e2c4-e8a5-4a42-b16a-e040e769756e",
+    "Attributes",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\0012ee47-9041-4b5d-9b77-535fba8b1442\\7f68c523-7536-4a79-b339-0ba0998f5dc4",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\0012ee47-9041-4b5d-9b77-535fba8b1442\\80e3c60e-bb94-4ad8-bbe0-0d3195efc663",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\0012ee47-9041-4b5d-9b77-535fba8b1442\\b6c43707-23d2-46d4-bd1a-ac91685c76bb",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\0012ee47-9041-4b5d-9b77-535fba8b1442\\bb50ccc4-ef9f-4008-a470-e6ea6737f152",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\0012ee47-9041-4b5d-9b77-535fba8b1442\\d3d55efd-c1ff-424e-9dc3-441be7833010",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\0012ee47-9041-4b5d-9b77-535fba8b1442\\d639518a-e56d-4345-8af2-b9f32fb26109",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\0012ee47-9041-4b5d-9b77-535fba8b1442\\dab60367-53fe-4fbc-825e-521d069d2456",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\0012ee47-9041-4b5d-9b77-535fba8b1442\\dbc9e238-6de9-49e3-92cd-8c2b4946b472",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\0012ee47-9041-4b5d-9b77-535fba8b1442\\fc7372b6-ab2d-43ee-8797-15e9841f2cca",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\0012ee47-9041-4b5d-9b77-535fba8b1442\\fc95af4d-40e7-4b6d-835a-56d131dbc80e",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\0d7dbae2-4294-402a-ba8e-26777e8488cd\\309dce9b-bef4-4119-9921-a851fb12f0f4",
+    "Attributes",
+    4,
+    2
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\0E796BDB-100D-47D6-A2D5-F7D2DAA51F51",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\238C9FA8-0AAD-41ED-83F4-97BE242C8F20\\1A34BDC3-7E6B-442E-A9D0-64B6EF378E84",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\238C9FA8-0AAD-41ED-83F4-97BE242C8F20\\25DFA149-5DD1-4736-B5AB-E8A37B5B8187",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\238C9FA8-0AAD-41ED-83F4-97BE242C8F20\\29f6c1db-86da-48c5-9fdb-f2b67b1f44da",
+    "Attributes",
+    4,
+    2
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\238C9FA8-0AAD-41ED-83F4-97BE242C8F20\\7bc4a2f9-d8fc-4469-b07b-33eb785aaca0",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\238C9FA8-0AAD-41ED-83F4-97BE242C8F20\\9d7815a6-7ee4-497e-8888-515a05f02364",
+    "Attributes",
+    4,
+    2
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\238C9FA8-0AAD-41ED-83F4-97BE242C8F20\\A4B195F5-8225-47D8-8012-9D41369786E2",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\238C9FA8-0AAD-41ED-83F4-97BE242C8F20\\abfc2519-3608-4c2a-94ea-171b0ed546ab",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\238C9FA8-0AAD-41ED-83F4-97BE242C8F20\\d4c1d4c8-d5cc-43d3-b83e-fc51215cb04d",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\245d8541-3943-4422-b025-13a784f679b7",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\2a737441-1930-4402-8d77-b2bebba308a3\\0853a681-27c8-4100-a2fd-82013e970683",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\2a737441-1930-4402-8d77-b2bebba308a3\\498c044a-201b-4631-a522-5c744ed4e678",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\2a737441-1930-4402-8d77-b2bebba308a3\\d4e98f31-5ffe-4ce1-be31-1b38b384c009",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\2E601130-5351-4d9d-8E04-252966BAD054\\3166BC41-7E98-4e03-B34E-EC0F5F2B218E",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\2E601130-5351-4d9d-8E04-252966BAD054\\C36F0EB4-2988-4a70-8EEE-0884FC2C2433",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\2E601130-5351-4d9d-8E04-252966BAD054\\C42B79AA-AA3A-484b-A98F-2CF32AA90A28",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\2E601130-5351-4d9d-8E04-252966BAD054\\D502F7EE-1DC7-4EFD-A55D-F04B6F5C0545",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\48672F38-7A9A-4bb2-8BF8-3D85BE19DE4E\\2BFC24F9-5EA2-4801-8213-3DBAE01AA39D",
+    "Attributes",
+    4,
+    2
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\48672F38-7A9A-4bb2-8BF8-3D85BE19DE4E\\73CDE64D-D720-4bb2-A860-C755AFE77EF2",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\48672F38-7A9A-4bb2-8BF8-3D85BE19DE4E\\D6BA4903-386F-4c2c-8ADB-5C21B3328D25",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\4f971e89-eebd-4455-a8de-9e59040e7347\\5ca83367-6e45-459f-a27b-476b1d01c936",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\4f971e89-eebd-4455-a8de-9e59040e7347\\7648efa3-dd9c-4e3e-b566-50f929386280",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\4f971e89-eebd-4455-a8de-9e59040e7347\\833a6b62-dfa4-46d1-82f8-e09e34d029d6",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\4f971e89-eebd-4455-a8de-9e59040e7347\\96996bc0-ad50-47ec-923b-6f41874dd9eb",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\4f971e89-eebd-4455-a8de-9e59040e7347\\99ff10e7-23b1-4c07-a9d1-5c3206d741b4",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\4faab71a-92e5-4726-b531-224559672d19",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\06cadf0e-64ed-448a-8927-ce7bf90eb35d",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\06cadf0e-64ed-448a-8927-ce7bf90eb35e",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\0cc5b647-c1df-4637-891a-dec35c318583",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\0cc5b647-c1df-4637-891a-dec35c318584",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\12a0ab44-fe28-4fa9-b3bd-4b64f44960a6",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\12a0ab44-fe28-4fa9-b3bd-4b64f44960a7",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\1facfc65-a930-4bc5-9f38-504ec097bbc0",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\2430ab6f-a520-44a2-9601-f7f23b5134b1",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\2ddd5a84-5a71-437e-912a-db0b8c788732",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\36687f9e-e3a5-4dbf-b1dc-15eb381c6863",
+    "Attributes",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\36687f9e-e3a5-4dbf-b1dc-15eb381c6864",
+    "Attributes",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\3b04d4fd-1cc7-4f23-ab1c-d1337819c4bb",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\4009efa7-e72d-4cba-9edf-91084ea8cbc3",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\40fbefc7-2e9d-4d25-a185-0cfd8574bac6",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\40fbefc7-2e9d-4d25-a185-0cfd8574bac7",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\447235c7-6a8d-4cc0-8e24-9eaf70b96e2b",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\447235c7-6a8d-4cc0-8e24-9eaf70b96e2c",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\45bcc044-d885-43e2-8605-ee0ec6e96b59",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\465e1f50-b610-473a-ab58-00d1077dc418",
+    "Attributes",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\465e1f50-b610-473a-ab58-00d1077dc419",
+    "Attributes",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\4b92d758-5a24-4851-a470-815d78aee119",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\4bdaf4e9-d103-46d7-a5f0-6280121616ef",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\4d2b0152-7d5c-498b-88e2-34345392a2c5",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\4e4450b3-6179-4e91-b8f1-5bb9938f81a1",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\5d76a2ca-e8c0-402f-a133-2158492d58ad",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\616cdaa5-695e-4545-97ad-97dc2d1bdd88",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\616cdaa5-695e-4545-97ad-97dc2d1bdd89",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\619b7505-003b-4e82-b7a6-4dd29c300971",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\619b7505-003b-4e82-b7a6-4dd29c300972",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\6c2993b0-8f48-481f-bcc6-00dd2742aa06",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\71021b41-c749-4d21-be74-a00f335d582b",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\75b0ae3f-bce0-45a7-8c89-c9611c25e100",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\75b0ae3f-bce0-45a7-8c89-c9611c25e101",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\7b224883-b3cc-4d79-819f-8374152cbe7c",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\7d24baa7-0b84-480f-840c-1b0743c00f5f",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\7d24baa7-0b84-480f-840c-1b0743c00f60",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\7f2492b6-60b1-45e5-ae55-773f8cd5caec",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\7f2f5cfa-f10c-4823-b5e1-e93ae85f46b5",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\893dee8e-2bef-41e0-89c6-b55d0929964c",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\893dee8e-2bef-41e0-89c6-b55d0929964d",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\8baa4a8a-14c6-4451-8e8b-14bdbd197537",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\93b8b6dc-0698-4d1c-9ee4-0644e900c85d",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\943c8cb6-6f93-4227-ad87-e9a3feec08d1",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\94D3A615-A899-4AC5-AE2B-E4D8F634367F",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\97cfac41-2217-47eb-992d-618b1977c907",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\984cf492-3bed-4488-a8f9-4286c97bf5aa",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\984cf492-3bed-4488-a8f9-4286c97bf5ab",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\9943e905-9a30-4ec1-9b99-44dd3b76f7a2",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\b000397d-9b0b-483d-98c9-692a6060cfbf",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\bae08b81-2d5e-4688-ad6a-13243356654b",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\bc5038f7-23e0-4960-96da-33abaf5935ec",
+    "Attributes",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\bc5038f7-23e0-4960-96da-33abaf5935ed",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\be337238-0d82-4146-a960-4f3749d470c7",
+    "Attributes",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\c4581c31-89ab-4597-8e2b-9c9cab440e6b",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\c7be0679-2817-4d69-9d02-519a537ed0c6",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\cfeda3d0-7697-4566-a922-a9086cd49dfa",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\d8edeb9b-95cf-4f95-a73c-b061973693c8",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\d8edeb9b-95cf-4f95-a73c-b061973693c9",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\dfd10d17-d5eb-45dd-877a-9a34ddd15c82",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\e0007330-f589-42ed-a401-5ddb10e785d3",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\ea062031-0e34-4ff1-9b6d-eb1059334028",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\ea062031-0e34-4ff1-9b6d-eb1059334029",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\f735a673-2066-4f80-a0c5-ddee0cf1bf5d",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\f8861c27-95e7-475c-865b-13c0cb3f9d6b",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\54533251-82be-4824-96c1-47b60b740d00\\fddc842b-8364-4edc-94cf-c17f60de1c80",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\5FB4938D-1EE8-4b0f-9A3C-5036B0AB995C\\DD848B2A-8A5D-4451-9AE2-39CD41658F6C",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\68AFB2D9-EE95-47A8-8F50-4115088073B1",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\7516b95f-f776-4464-8c53-06167f40cc99\\17aaa29b-8b43-4b94-aafe-35f64daaf1ee",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\7516b95f-f776-4464-8c53-06167f40cc99\\3c0bc021-c8a8-4e07-a973-6b14cbcb2b7e",
+    "Attributes",
+    4,
+    2
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\7516b95f-f776-4464-8c53-06167f40cc99\\684C3E69-A4F7-4014-8754-D45179A56167",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\7516b95f-f776-4464-8c53-06167f40cc99\\8EC4B3A5-6868-48c2-BE75-4F3044BE88A7",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\7516b95f-f776-4464-8c53-06167f40cc99\\90959d22-d6a1-49b9-af93-bce885ad335b",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\7516b95f-f776-4464-8c53-06167f40cc99\\A9CEB8DA-CD46-44FB-A98B-02AF69DE4623",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\7516b95f-f776-4464-8c53-06167f40cc99\\aded5e82-b909-4619-9949-f5d71dac0bcb",
+    "Attributes",
+    4,
+    2
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\7516b95f-f776-4464-8c53-06167f40cc99\\f1fbfde2-a960-4165-9f88-50667911ce96",
+    "Attributes",
+    4,
+    2
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\7516b95f-f776-4464-8c53-06167f40cc99\\FBD9AA66-9553-4097-BA44-ED6E9D65EAB8",
+    "Attributes",
+    4,
+    2
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\8619B916-E004-4dd8-9B66-DAE86F806698\\468FE7E5-1158-46EC-88BC-5B96C9E44FD0",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\8619B916-E004-4dd8-9B66-DAE86F806698\\49CB11A5-56E2-4AFB-9D38-3DF47872E21B",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\8619B916-E004-4dd8-9B66-DAE86F806698\\5ADBBFBC-074E-4da1-BA38-DB8B36B2C8F3",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\8619B916-E004-4dd8-9B66-DAE86F806698\\60C07FE1-0556-45CF-9903-D56E32210242",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\8619B916-E004-4dd8-9B66-DAE86F806698\\82011705-FB95-4D46-8D35-4042B1D20DEF",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\8619B916-E004-4dd8-9B66-DAE86F806698\\9FE527BE-1B70-48DA-930D-7BCF17B44990",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\8619B916-E004-4dd8-9B66-DAE86F806698\\C763EE92-71E8-4127-84EB-F6ED043A3E3D",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\DE830923-A562-41AF-A086-E3A2C6BAD2DA",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\DE830923-A562-41AF-A086-E3A2C6BAD2DA\\13D09884-F74E-474A-A852-B6BDE8AD03A8",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\DE830923-A562-41AF-A086-E3A2C6BAD2DA\\5C5BB349-AD29-4ee2-9D0B-2B25270F7A81",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\DE830923-A562-41AF-A086-E3A2C6BAD2DA\\E69653CA-CF7F-4F05-AA73-CB833FA90AD4",
+    "Attributes",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\e276e160-7cb0-43c6-b20b-73f5dce39954\\a1662ab2-9d34-4e53-ba8b-2639b9e20857",
+    "Attributes",
+    4,
+    2
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\e73a048d-bf27-4f12-9731-8b2076e8891f\\5dbb7c9f-38e9-40d2-9749-4f8a0e9f640f",
+    "Attributes",
+    4,
+    2
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\e73a048d-bf27-4f12-9731-8b2076e8891f\\637ea02f-bbcb-4015-8e2c-a1c7b9c0b546",
+    "Attributes",
+    4,
+    2
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\e73a048d-bf27-4f12-9731-8b2076e8891f\\8183ba9a-e910-48da-8769-14ae6dc1170a",
+    "Attributes",
+    4,
+    2
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\e73a048d-bf27-4f12-9731-8b2076e8891f\\9a66d8d7-4ff7-4ef9-b5a2-5a326ca2a469",
+    "Attributes",
+    4,
+    2
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\e73a048d-bf27-4f12-9731-8b2076e8891f\\bcded951-187b-4d05-bccc-f7e51960c258",
+    "Attributes",
+    4,
+    2
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\e73a048d-bf27-4f12-9731-8b2076e8891f\\d8742dcb-3e6a-4b3c-b3fe-374623cdcf06",
+    "Attributes",
+    4,
+    2
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\e73a048d-bf27-4f12-9731-8b2076e8891f\\F3C5027D-CD16-4930-AA6B-90DB844A8F00",
+    "Attributes",
+    4,
+    2
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerSettings\\F15576E8-98B7-4186-B944-EAFA664402D9",
+    "Attributes",
+    4,
+    1
+   ]
+  ],
+  "drivers-sistema": {
+   "bam": 4,
+   "Ndu": 4,
+   "Beep": 4,
+   "UCPD": 4,
+   "GpuEnergyDrv": 1
+  },
+  "placa-rede": {
+   "placas": {
+    "Intel(R) Ethernet Connection (10) I219-V": [
+     [
+      "*FlowControl",
+      1,
+      "4"
+     ],
+     [
+      "*InterruptModeration",
+      1,
+      "1"
+     ],
+     [
+      "*IPChecksumOffloadIPv4",
+      1,
+      "3"
+     ],
+     [
+      "*LsoV2IPv4",
+      1,
+      "1"
+     ],
+     [
+      "*LsoV2IPv6",
+      1,
+      "1"
+     ],
+     [
+      "*ModernStandbyWoLMagicPacket",
+      1,
+      "1"
+     ],
+     [
+      "*PMARPOffload",
+      1,
+      "1"
+     ],
+     [
+      "*PMNSOffload",
+      1,
+      "1"
+     ],
+     [
+      "*PriorityVLANTag",
+      1,
+      "3"
+     ],
+     [
+      "*PtpHardwareTimestamp",
+      1,
+      "0"
+     ],
+     [
+      "*ReceiveBuffers",
+      1,
+      "256"
+     ],
+     [
+      "*SoftwareTimestamp",
+      1,
+      "0"
+     ],
+     [
+      "*TCPChecksumOffloadIPv4",
+      1,
+      "3"
+     ],
+     [
+      "*TCPChecksumOffloadIPv6",
+      1,
+      "3"
+     ],
+     [
+      "*TransmitBuffers",
+      1,
+      "512"
+     ],
+     [
+      "*UDPChecksumOffloadIPv4",
+      1,
+      "3"
+     ],
+     [
+      "*UDPChecksumOffloadIPv6",
+      1,
+      "3"
+     ],
+     [
+      "*WakeOnMagicPacket",
+      1,
+      "1"
+     ],
+     [
+      "*WakeOnPattern",
+      1,
+      "1"
+     ],
+     [
+      "AdaptiveIFS",
+      1,
+      "0"
+     ],
+     [
+      "AutoPowerSaveModeEnabled",
+      1,
+      "0"
+     ],
+     [
+      "EEELinkAdvertisement",
+      1,
+      "1"
+     ],
+     [
+      "EnablePME",
+      1,
+      "1"
+     ],
+     [
+      "ITR",
+      1,
+      "65535"
+     ],
+     [
+      "LinkNegotiationProcess",
+      1,
+      "1"
+     ],
+     [
+      "LogLinkStateEvent",
+      1,
+      "51"
+     ],
+     [
+      "MasterSlave",
+      1,
+      "0"
+     ],
+     [
+      "ReduceSpeedOnPowerDown",
+      1,
+      "1"
+     ],
+     [
+      "SipsEnabled",
+      1,
+      "0"
+     ],
+     [
+      "ULPMode",
+      1,
+      "1"
+     ],
+     [
+      "WaitAutoNegComplete",
+      1,
+      "2"
+     ],
+     [
+      "WakeOnLink",
+      1,
+      "0"
+     ],
+     [
+      "PnPCapabilities",
+      4,
+      24
+     ]
+    ]
+   },
+   "*": [
+    [
+     "*FlowControl",
+     1,
+     "4"
+    ],
+    [
+     "*InterruptModeration",
+     1,
+     "1"
+    ],
+    [
+     "*IPChecksumOffloadIPv4",
+     1,
+     "3"
+    ],
+    [
+     "*LsoV2IPv4",
+     1,
+     "1"
+    ],
+    [
+     "*LsoV2IPv6",
+     1,
+     "1"
+    ],
+    [
+     "*ModernStandbyWoLMagicPacket",
+     1,
+     "1"
+    ],
+    [
+     "*PMARPOffload",
+     1,
+     "1"
+    ],
+    [
+     "*PMNSOffload",
+     1,
+     "1"
+    ],
+    [
+     "*PriorityVLANTag",
+     1,
+     "3"
+    ],
+    [
+     "*PtpHardwareTimestamp",
+     1,
+     "0"
+    ],
+    [
+     "*ReceiveBuffers",
+     1,
+     "256"
+    ],
+    [
+     "*SoftwareTimestamp",
+     1,
+     "0"
+    ],
+    [
+     "*TCPChecksumOffloadIPv4",
+     1,
+     "3"
+    ],
+    [
+     "*TCPChecksumOffloadIPv6",
+     1,
+     "3"
+    ],
+    [
+     "*TransmitBuffers",
+     1,
+     "512"
+    ],
+    [
+     "*UDPChecksumOffloadIPv4",
+     1,
+     "3"
+    ],
+    [
+     "*UDPChecksumOffloadIPv6",
+     1,
+     "3"
+    ],
+    [
+     "*WakeOnMagicPacket",
+     1,
+     "1"
+    ],
+    [
+     "*WakeOnPattern",
+     1,
+     "1"
+    ],
+    [
+     "AdaptiveIFS",
+     1,
+     "0"
+    ],
+    [
+     "AutoPowerSaveModeEnabled",
+     1,
+     "0"
+    ],
+    [
+     "EEELinkAdvertisement",
+     1,
+     "1"
+    ],
+    [
+     "EnablePME",
+     1,
+     "1"
+    ],
+    [
+     "ITR",
+     1,
+     "65535"
+    ],
+    [
+     "LinkNegotiationProcess",
+     1,
+     "1"
+    ],
+    [
+     "LogLinkStateEvent",
+     1,
+     "51"
+    ],
+    [
+     "MasterSlave",
+     1,
+     "0"
+    ],
+    [
+     "ReduceSpeedOnPowerDown",
+     1,
+     "1"
+    ],
+    [
+     "SipsEnabled",
+     1,
+     "0"
+    ],
+    [
+     "ULPMode",
+     1,
+     "1"
+    ],
+    [
+     "WaitAutoNegComplete",
+     1,
+     "2"
+    ],
+    [
+     "WakeOnLink",
+     1,
+     "0"
+    ],
+    [
+     "PnPCapabilities",
+     4,
+     24
+    ]
+   ]
+  },
+  "mmcss-tarefas": [
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Audio",
+    "Affinity",
+    4,
+    4094
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Audio",
+    "Background Only",
+    1,
+    "True"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Audio",
+    "Clock Rate",
+    4,
+    10000
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Audio",
+    "GPU Priority",
+    4,
+    8
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Audio",
+    "Priority",
+    4,
+    6
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Audio",
+    "Scheduling Category",
+    1,
+    "Medium"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Audio",
+    "SFIO Priority",
+    1,
+    "Normal"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Capture",
+    "Affinity",
+    4,
+    4094
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Capture",
+    "Background Only",
+    1,
+    "True"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Capture",
+    "Clock Rate",
+    4,
+    10000
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Capture",
+    "GPU Priority",
+    4,
+    8
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Capture",
+    "Priority",
+    4,
+    5
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Capture",
+    "Scheduling Category",
+    1,
+    "Medium"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Capture",
+    "SFIO Priority",
+    1,
+    "Normal"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\DisplayPostProcessing",
+    "Affinity",
+    4,
+    4094
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\DisplayPostProcessing",
+    "Background Only",
+    1,
+    "True"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\DisplayPostProcessing",
+    "BackgroundPriority",
+    4,
+    8
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\DisplayPostProcessing",
+    "Clock Rate",
+    4,
+    10000
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\DisplayPostProcessing",
+    "GPU Priority",
+    4,
+    8
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\DisplayPostProcessing",
+    "Priority",
+    4,
+    8
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\DisplayPostProcessing",
+    "Scheduling Category",
+    1,
+    "High"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\DisplayPostProcessing",
+    "SFIO Priority",
+    1,
+    "Normal"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Distribution",
+    "Affinity",
+    4,
+    4094
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Distribution",
+    "Background Only",
+    1,
+    "True"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Distribution",
+    "Clock Rate",
+    4,
+    10000
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Distribution",
+    "GPU Priority",
+    4,
+    8
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Distribution",
+    "Priority",
+    4,
+    4
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Distribution",
+    "Scheduling Category",
+    1,
+    "Medium"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Distribution",
+    "SFIO Priority",
+    1,
+    "Normal"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Playback",
+    "Affinity",
+    4,
+    4094
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Playback",
+    "Background Only",
+    1,
+    "False"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Playback",
+    "BackgroundPriority",
+    4,
+    4
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Playback",
+    "Clock Rate",
+    4,
+    10000
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Playback",
+    "GPU Priority",
+    4,
+    8
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Playback",
+    "Priority",
+    4,
+    3
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Playback",
+    "Scheduling Category",
+    1,
+    "Medium"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Playback",
+    "SFIO Priority",
+    1,
+    "Normal"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Pro Audio",
+    "Affinity",
+    4,
+    4094
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Pro Audio",
+    "Background Only",
+    1,
+    "False"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Pro Audio",
+    "Clock Rate",
+    4,
+    10000
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Pro Audio",
+    "GPU Priority",
+    4,
+    8
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Pro Audio",
+    "Priority",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Pro Audio",
+    "Scheduling Category",
+    1,
+    "High"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Pro Audio",
+    "SFIO Priority",
+    1,
+    "Normal"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Window Manager",
+    "Affinity",
+    4,
+    4094
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Window Manager",
+    "Background Only",
+    1,
+    "True"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Window Manager",
+    "Clock Rate",
+    4,
+    10000
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Window Manager",
+    "GPU Priority",
+    4,
+    8
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Window Manager",
+    "Priority",
+    4,
+    5
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Window Manager",
+    "Scheduling Category",
+    1,
+    "Medium"
+   ],
+   [
+    "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile\\Tasks\\Window Manager",
+    "SFIO Priority",
+    1,
+    "Normal"
+   ]
+  ],
+  "disco-energia": [
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\PCI\\VEN_8086&DEV_43D2&SUBSYS_7D221462&REV_11\\instancia-1\\Device Parameters\\StorPort",
+    "EnableIdlePowerManagement",
+    4,
+    0
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\PCI\\VEN_8086&DEV_43D2&SUBSYS_7D221462&REV_11\\instancia-1\\Device Parameters\\StorPort",
+    "DisableD3Cold",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\PCI\\VEN_8086&DEV_43D2&SUBSYS_7D221462&REV_11\\instancia-1\\Device Parameters\\StorPort",
+    "DisableRuntimePowerManagement",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\SCSI\\Disk&Ven_JMicron&Prod_Tech\\instancia-1\\Device Parameters\\StorPort",
+    "DisableIdlePowerManagement",
+    4,
+    1
+   ],
+   [
+    "HKLM\\SYSTEM\\CurrentControlSet\\Enum\\SCSI\\Disk&Ven_WD&Prod_Green_SATA_SSD_2\\instancia-1\\Device Parameters\\StorPort",
+    "DisableIdlePowerManagement",
+    4,
+    1
+   ]
+  ]
+ },
+ "nome": "SamPowerPlan",
+ "off": [
+  "fuso",
+  "regional"
+ ]
+}
