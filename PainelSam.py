@@ -40,7 +40,7 @@ from tkinter import filedialog, messagebox, simpledialog, ttk
 from tkinter import font as tkfont
 
 # Versão do painel: só aqui. O compilar.bat lê daqui para a ficha do .exe (Propriedades > Detalhes).
-VERSAO = '1.0.0'
+VERSAO = '1.0.1'
 AUTOR = 'ADHDMind.exe'
 
 # ============================================================== caminhos

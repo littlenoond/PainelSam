@@ -1,8 +1,45 @@
+<p align="center"><img src="docs/imagens/capa.png" alt="Painel Sam: Windows 10 para jogos" width="820"></p>
+
 # Painel Sam
 
 Painel para otimizar o Windows 10 para jogos. Ele deixa o Windows igual a um **perfil** de configurações, com uma chave liga/desliga para cada opção. Desligar uma opção volta ao valor que este PC tinha antes de o painel mexer em qualquer coisa.
 
 É um único `.exe`: o perfil SamPowerPlan e o plano de energia Sam - Power vão dentro dele. Não precisa instalar nada.
+
+**[Baixar a versão mais recente](../../releases/latest)** · feito para o Windows 10 · grátis e de código aberto
+
+> Algumas opções **diminuem a segurança** do Windows. Leia os [avisos](#️-opções-que-diminuem-a-segurança) antes de ligar tudo.
+
+## Como é
+
+A tela inicial mostra quantas opções já estão iguais ao perfil, com um botão para ligar tudo e outro para voltar.
+
+<p align="center"><img src="docs/imagens/inicio.png" alt="Tela inicial" width="820"></p>
+
+Cada opção tem a sua chave e explica o que muda ao ligar e ao desligar.
+
+<p align="center"><img src="docs/imagens/jogos.png" alt="Seção Jogos e desempenho" width="820"></p>
+
+<details>
+<summary><b>Ver mais telas</b></summary>
+
+**Privacidade**
+
+<p align="center"><img src="docs/imagens/privacidade.png" alt="Seção Privacidade" width="820"></p>
+
+**Segurança**: cada risco vem escrito na própria opção
+
+<p align="center"><img src="docs/imagens/seguranca.png" alt="Seção Segurança" width="820"></p>
+
+**Energia**
+
+<p align="center"><img src="docs/imagens/energia.png" alt="Seção Energia" width="820"></p>
+
+**Perfis**
+
+<p align="center"><img src="docs/imagens/perfis.png" alt="Tela de perfis" width="820"></p>
+
+</details>
 
 ## Como funciona
 
@@ -82,9 +119,9 @@ Todo o código está aqui para quem quiser conferir. Quem preferir pode compilar
 
 ### Conferir se o arquivo é o original
 
-SHA256 do `PainelSam.exe` da versão atual (**1.0.0**):
+SHA256 do `PainelSam.exe` da versão atual (**1.0.1**):
 ```
-B813D7DBC8A0B629E6F98189242466C903E3C6C484860A6FC40DF1778E8DA931
+C8C0EC9885DA42C139F4BC2C1A094AD428DAB74A9DC28476FA3480C4AA24CCF4
 ```
 
 Para conferir, rode no PowerShell, na pasta onde o arquivo foi baixado:
@@ -123,6 +160,7 @@ PainelSam.ico              ícone do painel
 versao.txt                 modelo da ficha do .exe (a versão fica no PainelSam.py)
 gerar-versao.py            preenche a ficha do .exe com a versão, usado pelo compilar.bat
 compilar.bat               gera o PainelSam.exe
+docs\imagens\              imagens deste README
 ```
 
 ## Onde o painel guarda as coisas
